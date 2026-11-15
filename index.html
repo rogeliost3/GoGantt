@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GoGantt</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- PANTALLA PRINCIPAL -->
+<section class="pantalla" id="p-main">
+  <h1>GoGantt</h1>
+  <div class="botones3">
+    <button data-ir="tiempo">Tiempo</button>
+    <button data-ir="tareas">Tareas</button>
+    <button data-ir="temas">Temas</button>
+  </div>
+  <div class="params">
+    <label>Máx. págs/hora <input type="number" min="1" step="0.5" data-p="maxPagHora"></label>
+    <label>Acumular sobrante <input type="checkbox" data-p="acumular"></label>
+    <label>Sobrante ≤ págs <input type="number" min="0" step="0.5" data-p="umbral"></label>
+  </div>
+  <button id="btnCalc" class="primario" disabled>Calcular Gantt</button>
+  <div id="faltan" class="ayuda"></div>
+  <div id="barra" hidden><div id="barraIn">0%</div></div>
+  <div id="avisos"></div>
+  <div id="exportes" hidden>
+    <button id="btnXls">Guardar diagrama como Excel</button>
+    <button id="btnLista">Guardar diagrama como listado</button>
+  </div>
+  <div id="vp"><div id="lienzo"></div></div>
+</section>
+
+<!-- PANTALLAS DE EDICIÓN -->
+<section class="pantalla" id="p-tiempo" hidden>
+  <h2>Tiempo disponible</h2>
+  <p class="ayuda">Fecha, nº de horas y tarea de cada hora.</p>
+  <div id="ed-tiempo"></div>
+  <button data-add="tiempo">+ Añadir día</button>
+  <div class="pie"><button data-load="tiempo">Cargar</button><button data-save="tiempo">Guardar</button><button data-ir="main">Volver</button></div>
+</section>
+
+<section class="pantalla" id="p-tareas" hidden>
+  <h2>Tareas</h2>
+  <p class="ayuda">"Computa" = las horas de esta tarea restan páginas pendientes.</p>
+  <div id="ed-tareas"></div>
+  <button data-add="tareas">+ Añadir tarea</button>
+  <div class="pie"><button data-load="tareas">Cargar</button><button data-save="tareas">Guardar</button><button data-ir="main">Volver</button></div>
+</section>
+
+<section class="pantalla" id="p-temas" hidden>
+  <h2>Temas</h2>
+  <div id="ed-temas"></div>
+  <button data-add="temas">+ Añadir tema</button>
+  <div class="pie"><button data-load="temas">Cargar</button><button data-save="temas">Guardar</button><button data-ir="main">Volver</button></div>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>
