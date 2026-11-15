@@ -1,0 +1,320 @@
+16/11/2026
+  Hora 1: Estudio - 15.– Redes IP: (1.8 págs)
+  Hora 2: Estudio - 15.– Redes IP: (1.8 págs)
+  Hora 3: Tests - 15.– Redes IP:
+
+17/11/2026
+  Hora 1: Estudio - 15.– Redes IP: (1.8 págs)
+  Hora 2: Estudio - 15.– Redes IP: (1.8 págs)
+  Hora 3: Tests - 15.– Redes IP:
+
+18/11/2026
+  Hora 1: Estudio - 15.– Redes IP: (1.8 págs)
+  Hora 2: Estudio - 15.– Redes IP: (1.8 págs) + 15.– Redes IP: (0.4 págs)
+  Hora 3: Tests - 15.– Redes IP:
+
+19/11/2026
+  Hora 1: Estudio - 16.– Redes inalámbricas: (1.8 págs)
+  Hora 2: Estudio - 16.– Redes inalámbricas: (1.8 págs)
+  Hora 3: Tests - 16.– Redes inalámbricas:
+
+20/11/2026
+  Hora 1: Estudio - 16.– Redes inalámbricas: (1.8 págs)
+  Hora 2: Estudio - 16.– Redes inalámbricas: (0.8 págs) + 17.– Internet: (1 págs)
+  Hora 3: Tests - 16.– Redes inalámbricas:
+
+23/11/2026
+  Hora 1: Estudio - 17.– Internet: (1.8 págs)
+  Hora 2: Estudio - 17.– Internet: (1.8 págs) + 17.– Internet: (1.2 págs)
+  Hora 3: Tests - 17.– Internet:
+
+24/11/2026
+  Hora 1: Estudio - edición HTML, (1.8 págs)
+  Hora 2: Estudio - edición HTML, (1.8 págs)
+  Hora 3: Tests - 17.– Internet:
+
+25/11/2026
+  Hora 1: Estudio - edición HTML, (1.8 págs)
+  Hora 2: Estudio - edición HTML, (1.8 págs) + edición HTML, (1.4 págs)
+  Hora 3: Tests - edición HTML,
+
+26/11/2026
+  Hora 1: Estudio - hojas de estilo CSS, (1.8 págs)
+  Hora 2: Estudio - hojas de estilo CSS, (1.8 págs)
+  Hora 3: Tests - edición HTML,
+
+27/11/2026
+  Hora 1: Estudio - hojas de estilo CSS, (1.8 págs)
+  Hora 2: Estudio - hojas de estilo CSS, (1.8 págs) + hojas de estilo CSS, (1.8 págs)
+  Hora 3: Tests - hojas de estilo CSS,
+
+30/11/2026
+  Hora 1: Estudio - XML, (1.8 págs)
+  Hora 2: Estudio - XML, (1.8 págs)
+  Hora 3: Tests - hojas de estilo CSS,
+
+01/12/2026
+  Hora 1: Estudio - XML, (1.8 págs)
+  Hora 2: Estudio - XML, (1.2 págs) + JavaScript). (0.6 págs)
+  Hora 3: Tests - hojas de estilo CSS,
+
+02/12/2026
+  Hora 1: Estudio - JavaScript). (1.8 págs)
+  Hora 2: Estudio - JavaScript). (1.8 págs)
+  Hora 3: Tests - XML,
+
+03/12/2026
+  Hora 1: Estudio - JavaScript). (1.8 págs)
+  Hora 2: Estudio - JavaScript). (1.2 págs) + 18.– Sitios web: (0.6 págs)
+  Hora 3: Tests - XML,
+
+04/12/2026
+  Hora 1: Estudio - 18.– Sitios web: (1.8 págs)
+  Hora 2: Estudio - 18.– Sitios web: (1.8 págs) + 18.– Sitios web: (1.9 págs)
+  Hora 3: Tests - JavaScript).
+
+09/12/2026
+  Hora 1: Estudio - 19.– Correo electrónico: (1.8 págs)
+  Hora 2: Estudio - 19.– Correo electrónico: (1.8 págs)
+  Hora 3: Tests - JavaScript).
+
+10/12/2026
+  Hora 1: Estudio - 19.– Correo electrónico: (1.8 págs)
+  Hora 2: Estudio - 19.– Correo electrónico: (1.8 págs)
+  Hora 3: Tests - 18.– Sitios web:
+
+11/12/2026
+  Hora 1: Estudio - 19.– Correo electrónico: (1.8 págs)
+  Hora 2: Estudio - 19.– Correo electrónico: (1.8 págs)
+  Hora 3: Tests - 19.– Correo electrónico:
+
+14/12/2026
+  Hora 1: Estudio - 19.– Correo electrónico: (1.8 págs)
+  Hora 2: Estudio - 19.– Correo electrónico: (1.8 págs)
+  Hora 3: Tests - 15.– Redes IP:
+
+15/12/2026
+  Hora 1: Estudio - 19.– Correo electrónico: (1.8 págs)
+  Hora 2: Estudio - 19.– Correo electrónico: (1.8 págs) + 19.– Correo electrónico: (0.4 págs)
+  Hora 3: Tests - 16.– Redes inalámbricas:
+
+16/12/2026
+  Hora 1: Estudio - 21.– Computación en la nube (Cloud Computing): (1.8 págs)
+  Hora 2: Estudio - 21.– Computación en la nube (Cloud Computing): (1.8 págs) + 21.– Computación en la nube (Cloud Computing): (1 págs)
+  Hora 3: Tests - 15.– Redes IP:
+
+17/12/2026
+  Hora 1: Estudio - 22.– ENI: Esquema nacional de interoperabilidad en el ámbito de la administración electrónica. (1.8 págs)
+  Hora 2: Estudio - 22.– ENI: Esquema nacional de interoperabilidad en el ámbito de la administración electrónica. (1.2 págs) + 23.– Trabajo en grupo y equipos de trabajo: (0.5 págs)
+  Hora 3: Tests - 21.– Computación en la nube (Cloud Computing):
+
+21/12/2026
+  Hora 1: Estudio - 23.– Trabajo en grupo y equipos de trabajo: (1.8 págs)
+  Hora 2: Estudio - 23.– Trabajo en grupo y equipos de trabajo: (1.8 págs)
+  Hora 3: Tests - 22.– ENI: Esquema nacional de interoperabilidad en el ámbito de la administración electrónica.
+
+22/12/2026
+  Hora 1: Estudio - 23.– Trabajo en grupo y equipos de trabajo: (1.8 págs)
+  Hora 2: Estudio - 23.– Trabajo en grupo y equipos de trabajo: (0.4 págs) + 24.– Desarrollo y gestión de proyectos: (1.3 págs)
+  Hora 3: Tests - 22.– ENI: Esquema nacional de interoperabilidad en el ámbito de la administración electrónica.
+
+23/12/2026
+  Hora 1: Estudio - 24.– Desarrollo y gestión de proyectos: (1.8 págs)
+  Hora 2: Estudio - 24.– Desarrollo y gestión de proyectos: (1.8 págs) + 24.– Desarrollo y gestión de proyectos: (0 págs)
+  Hora 3: Tests - 23.– Trabajo en grupo y equipos de trabajo:
+
+28/12/2026
+  Hora 1: Estudio - 25.– Teletrabajo: (1.5 págs) + 26.– Seguridad en Sistemas Informáticos (0.3 págs)
+  Hora 2: Estudio - 26.– Seguridad en Sistemas Informáticos (1.8 págs)
+  Hora 3: Tests - 22.– ENI: Esquema nacional de interoperabilidad en el ámbito de la administración electrónica.
+
+29/12/2026
+  Hora 1: Estudio - 26.– Seguridad en Sistemas Informáticos (1.8 págs)
+  Hora 2: Estudio - 26.– Seguridad en Sistemas Informáticos (0.4 págs) + 27.– Respaldo de la información (1.4 págs)
+  Hora 3: Tests - 22.– ENI: Esquema nacional de interoperabilidad en el ámbito de la administración electrónica.
+
+30/12/2026
+  Hora 1: Estudio - 27.– Respaldo de la información (1.8 págs)
+  Hora 2: Estudio - 27.– Respaldo de la información (0.5 págs) + 28.– Gestión de amenazas y vulnerabilidades. (1.2 págs)
+  Hora 3: Tests - 22.– ENI: Esquema nacional de interoperabilidad en el ámbito de la administración electrónica.
+
+04/01/2027
+  Hora 1: Estudio - 28.– Gestión de amenazas y vulnerabilidades. (1.8 págs)
+  Hora 2: Estudio - 28.– Gestión de amenazas y vulnerabilidades. (1.8 págs) + 28.– Gestión de amenazas y vulnerabilidades. (0 págs)
+  Hora 3: Tests - 23.– Trabajo en grupo y equipos de trabajo:
+
+05/01/2027
+  Hora 1: Estudio - 29.– Ciberseguridad. (1.8 págs)
+  Hora 2: Estudio - 29.– Ciberseguridad. (1.8 págs) + 29.– Ciberseguridad. (0.3 págs)
+  Hora 3: Tests - 23.– Trabajo en grupo y equipos de trabajo:
+
+07/01/2027
+  Hora 1: Estudio - 30.– Identificación de usuarios/usuarias. Definición y conceptos: (1.8 págs)
+  Hora 2: Estudio - 30.– Identificación de usuarios/usuarias. Definición y conceptos: (1.8 págs) + 30.– Identificación de usuarios/usuarias. Definición y conceptos: (0.3 págs)
+  Hora 3: Tests - 23.– Trabajo en grupo y equipos de trabajo:
+
+08/01/2027
+  Hora 1: Estudio - 31.– Esquema nacional de seguridad (ENS). (1.8 págs)
+  Hora 2: Estudio - 31.– Esquema nacional de seguridad (ENS). (1.8 págs)
+  Hora 3: Tests - 23.– Trabajo en grupo y equipos de trabajo:
+
+11/01/2027
+  Hora 1: Estudio - 31.– Esquema nacional de seguridad (ENS). (1.8 págs)
+  Hora 2: Estudio - 31.– Esquema nacional de seguridad (ENS). (1.2 págs) + 32.– GureSeK: (0.6 págs)
+  Hora 3: Tests - 23.– Trabajo en grupo y equipos de trabajo:
+
+12/01/2027
+  Hora 1: Estudio - 32.– GureSeK: (1.8 págs)
+  Hora 2: Estudio - 32.– GureSeK: (1.8 págs) + 32.– GureSeK: (1.1 págs)
+  Hora 3: Tests - 24.– Desarrollo y gestión de proyectos:
+
+13/01/2027
+  Hora 1: Estudio - 33.– RGPD. Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las personas físicas en lo que respecta al tratamiento de datos personales y a la libre circulación de estos datos y por el que se deroga la Directiva 95/46/CE (Reglamento general de protección de datos). (1.8 págs)
+  Hora 2: Estudio - 33.– RGPD. Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las personas físicas en lo que respecta al tratamiento de datos personales y a la libre circulación de estos datos y por el que se deroga la Directiva 95/46/CE (Reglamento general de protección de datos). (1.8 págs) + 33.– RGPD. Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las personas físicas en lo que respecta al tratamiento de datos personales y a la libre circulación de estos datos y por el que se deroga la Directiva 95/46/CE (Reglamento general de protección de datos). (1.3 págs)
+  Hora 3: Tests - 24.– Desarrollo y gestión de proyectos:
+
+14/01/2027
+  Hora 1: Estudio - 34.– LOPDGDD: normativa. Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales. (1.8 págs)
+  Hora 2: Estudio - 34.– LOPDGDD: normativa. Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales. (1.8 págs) + 34.– LOPDGDD: normativa. Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales. (0.1 págs)
+  Hora 3: Tests - 24.– Desarrollo y gestión de proyectos:
+
+15/01/2027
+  Hora 1: Estudio - 35.– Entidades relacionadas con la gestión informática en el Sector Público vasco: (1.8 págs)
+  Hora 2: Estudio - 35.– Entidades relacionadas con la gestión informática en el Sector Público vasco: (1.8 págs) + 35.– Entidades relacionadas con la gestión informática en el Sector Público vasco: (0.3 págs)
+  Hora 3: Tests - 24.– Desarrollo y gestión de proyectos:
+
+18/01/2027
+  Hora 1: Estudio - 36.– Estándares tecnológicos del Gobierno Vasco: (1.8 págs)
+  Hora 2: Estudio - 36.– Estándares tecnológicos del Gobierno Vasco: (1.8 págs)
+  Hora 3: Tests - 24.– Desarrollo y gestión de proyectos:
+
+21/01/2027
+  Hora 1: Estudio - 36.– Estándares tecnológicos del Gobierno Vasco: (1.8 págs)
+  Hora 2: Estudio - 36.– Estándares tecnológicos del Gobierno Vasco: (1.8 págs)
+  Hora 3: Tests - 25.– Teletrabajo:
+
+22/01/2027
+  Hora 1: Estudio - 36.– Estándares tecnológicos del Gobierno Vasco: (1.8 págs)
+  Hora 2: Estudio - 36.– Estándares tecnológicos del Gobierno Vasco: (0.5 págs) + 37.– Sede electrónica del Gobierno Vasco. (1.2 págs) + 37.– Sede electrónica del Gobierno Vasco. (2 págs)
+  Hora 3: Tests - 25.– Teletrabajo:
+
+25/01/2027
+  Hora 1: Estudio - CE (1.8 págs)
+  Hora 2: Estudio - CE (0.6 págs) + ORG.TERRITORIAL ESTADO (1.1 págs) + ORG.TERRITORIAL ESTADO (0.7 págs)
+  Hora 3: Tests - 24.– Desarrollo y gestión de proyectos:
+
+26/01/2027
+  Hora 1: Estudio - DERECHO UE (1.4 págs) + ORG. POLITICA Y ADMIN DE LA CAPV (0.4 págs)
+  Hora 2: Estudio - ORG. POLITICA Y ADMIN DE LA CAPV (1 págs) + INSTITUCIONES COMUNES, TERR. HISTORICOS Y CONCIERTO ECONOMICO (0.7 págs) + INSTITUCIONES COMUNES, TERR. HISTORICOS Y CONCIERTO ECONOMICO (0.5 págs)
+  Hora 3: Tests - 22.– ENI: Esquema nacional de interoperabilidad en el ámbito de la administración electrónica.
+
+27/01/2027
+  Hora 1: Estudio - IGUALDAD (1.8 págs)
+  Hora 2: Estudio - IGUALDAD (0.3 págs) + ADMON ELECTRONICA SERV DIGITAKES AAPP (1.4 págs) + ADMON ELECTRONICA SERV DIGITAKES AAPP (1.1 págs)
+  Hora 3: Tests - 21.– Computación en la nube (Cloud Computing):
+
+28/01/2027
+  Hora 1: Estudio - EUSKERA (1.7 págs) + EBEP ADMON CAPV (0.1 págs)
+  Hora 2: Estudio - EBEP ADMON CAPV (1.8 págs) + EBEP ADMON CAPV (1.2 págs)
+  Hora 3: Tests - 19.– Correo electrónico:
+
+29/01/2027
+  Hora 1: Estudio - LOPDGDD RGPD (1.3 págs) + PRL (0.5 págs)
+  Hora 2: Estudio - PRL (1.1 págs) + PANTALLAS (0.6 págs) + PANTALLAS (1.2 págs)
+  Hora 3: Tests - JavaScript).
+
+01/02/2027
+  Hora 1: Estudio - PRIMEROS AUXILIOS (1.8 págs)
+  Hora 2: Estudio - PRIMEROS AUXILIOS (0 págs) + GONIERNO ABIERTO (1.7 págs) + GONIERNO ABIERTO (0.1 págs)
+  Hora 3: Tests - XML,
+
+02/02/2027
+  Hora 1: Estudio - DOC ADMIN EXPEDIENTE ELECTRONICO (1.5 págs) + FIRMA ELECTRONICA (0.3 págs)
+  Hora 2: Estudio - FIRMA ELECTRONICA (1.2 págs) + DERECHOS CS Y ACCESO A ARCHIVOS Y REGISTROS (0.5 págs) + DERECHOS CS Y ACCESO A ARCHIVOS Y REGISTROS (0.6 págs)
+  Hora 3: Tests - edición HTML,
+
+03/02/2027
+  Hora 1: Estudio - COMUNICACION (0.9 págs) + COMUNICACION ORAL Y ATT PUBLICO (0.9 págs)
+  Hora 2: Estudio - COMUNICACION ORAL Y ATT PUBLICO (0.1 págs) + FUENTES DERECHO ADMIN (1 págs) + ORG. ADMIN  Y ORGANOS COLEGIADOS (0.6 págs) + ORG. ADMIN  Y ORGANOS COLEGIADOS (0.5 págs)
+  Hora 3: Tests - 15.– Redes IP:
+
+04/02/2027
+  Hora 1: Estudio - ACTO ADMIN EFICACIA SILENCIO NULIDAD ANULABILIDAD (1.5 págs) + PROC ADMIN PRINCIPIOS INTERESADOS ABSTENCION RECUSACION (0.3 págs)
+  Hora 2: Estudio - PROC ADMIN PRINCIPIOS INTERESADOS ABSTENCION RECUSACION (0.9 págs) + FASES PROX ADMIN (0.8 págs) + FASES PROX ADMIN (0.2 págs)
+  Hora 3: Tests - PROC ADMIN PRINCIPIOS INTERESADOS ABSTENCION RECUSACION
+
+05/02/2027
+  Hora 1: Estudio - REVISIO ACTOS VIA ADMIN Y RECURSOS (1.1 págs) + RESPOSABILIDAD PATRIMONIAL AAPP (0.7 págs)
+  Hora 2: Estudio - RESPOSABILIDAD PATRIMONIAL AAPP (0.5 págs)
+  Hora 3: Tests - FASES PROX ADMIN
+
+08/02/2027
+  Hora 1: Estudio - 
+  Hora 2: Estudio - 
+  Hora 3: Tests - REVISIO ACTOS VIA ADMIN Y RECURSOS
+
+09/02/2027
+  Hora 1: Estudio - 
+  Hora 2: Estudio - 
+  Hora 3: Tests - RESPOSABILIDAD PATRIMONIAL AAPP
+
+10/02/2027
+  Hora 1: Estudio - 
+  Hora 2: Estudio - 
+  Hora 3: Tests - 15.– Redes IP:
+
+11/02/2027
+  Hora 1: Estudio - 
+  Hora 2: Estudio - 
+  Hora 3: Tests - 16.– Redes inalámbricas:
+
+12/02/2027
+  Hora 1: Estudio - 
+  Hora 2: Estudio - 
+  Hora 3: Tests - 17.– Internet:
+
+15/02/2027
+  Hora 1: Repasar - edición HTML,
+  Hora 2: Repasar - hojas de estilo CSS,
+  Hora 3: Tests - XML,
+
+16/02/2027
+  Hora 1: Repasar - JavaScript).
+  Hora 2: Repasar - 18.– Sitios web:
+  Hora 3: Tests - 19.– Correo electrónico:
+
+17/02/2027
+  Hora 1: Repasar - 21.– Computación en la nube (Cloud Computing):
+  Hora 2: Repasar - 22.– ENI: Esquema nacional de interoperabilidad en el ámbito de la administración electrónica.
+  Hora 3: Tests - 23.– Trabajo en grupo y equipos de trabajo:
+
+18/02/2027
+  Hora 1: Repasar - 24.– Desarrollo y gestión de proyectos:
+  Hora 2: Repasar - 25.– Teletrabajo:
+  Hora 3: Tests - 26.– Seguridad en Sistemas Informáticos
+
+19/02/2027
+  Hora 1: Repasar - 27.– Respaldo de la información
+  Hora 2: Repasar - 28.– Gestión de amenazas y vulnerabilidades.
+  Hora 3: Tests - 29.– Ciberseguridad.
+
+20/02/2027
+  Hora 1: Repasar - 30.– Identificación de usuarios/usuarias. Definición y conceptos:
+  Hora 2: Repasar - 31.– Esquema nacional de seguridad (ENS).
+  Hora 3: Tests - 32.– GureSeK:
+
+21/02/2027
+  Hora 1: Repasar - 33.– RGPD. Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las personas físicas en lo que respecta al tratamiento de datos personales y a la libre circulación de estos datos y por el que se deroga la Directiva 95/46/CE (Reglamento general de protección de datos).
+  Hora 2: Repasar - 34.– LOPDGDD: normativa. Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales.
+  Hora 3: Tests - 35.– Entidades relacionadas con la gestión informática en el Sector Público vasco:
+
+22/02/2027
+  Hora 1: Repasar - 36.– Estándares tecnológicos del Gobierno Vasco:
+  Hora 2: Repasar - 37.– Sede electrónica del Gobierno Vasco.
+  Hora 3: Tests - CE
+
+23/02/2027
+  Hora 1: Repasar - ORG.TERRITORIAL ESTADO
+  Hora 2: Repasar - DERECHO UE
+  Hora 3: Tests - ORG. POLITICA Y ADMIN DE LA CAPV
+

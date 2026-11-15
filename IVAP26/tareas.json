@@ -1,0 +1,17 @@
+[
+ {
+  "id": 1,
+  "nombre": "Resumir",
+  "computa": true
+ },
+ {
+  "id": 2,
+  "nombre": "Tests",
+  "computa": false
+ },
+ {
+  "id": 3,
+  "nombre": "Repaso",
+  "computa": false
+ }
+]
