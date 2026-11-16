@@ -1,10 +1,6 @@
 [
  {
-  "nombre": "15.– Redes IP:",
-  "paginas": 11
- },
- {
-  "nombre": "16.– Redes inalámbricas:",
+  "nombre": "16.– Redes inalámbricas",
   "paginas": 6.1
  },
  {
@@ -12,51 +8,51 @@
   "paginas": 5.7
  },
  {
-  "nombre": "edición HTML,",
+  "nombre": "17a-Edición HTML",
   "paginas": 8.5
  },
  {
-  "nombre": "hojas de estilo CSS,",
+  "nombre": "17b-Hojas de estilo CSS",
   "paginas": 8.9
  },
  {
-  "nombre": "XML,",
+  "nombre": "17c-XML",
   "paginas": 6.5
  },
  {
-  "nombre": "JavaScript).",
+  "nombre": "17d-JavaScript",
   "paginas": 7.1
  },
  {
-  "nombre": "18.– Sitios web:",
+  "nombre": "18.– Sitios web",
   "paginas": 6
  },
  {
-  "nombre": "19.– Correo electrónico:",
+  "nombre": "19.– Correo electrónico",
   "paginas": 18.1
  },
  {
-  "nombre": "20.– Redes sociales. Características y uso.",
+  "nombre": "20.– Redes sociales. Características y uso",
   "paginas": 0
  },
  {
-  "nombre": "21.– Computación en la nube (Cloud Computing):",
+  "nombre": "21.– Computación en la nube (Cloud Computing)",
   "paginas": 4.5
  },
  {
-  "nombre": "22.– ENI: Esquema nacional de interoperabilidad en el ámbito de la administración electrónica.",
+  "nombre": "22.– ENI: Esquema nacional de interoperabilidad en el ámbito de la administración electrónica",
   "paginas": 3
  },
  {
-  "nombre": "23.– Trabajo en grupo y equipos de trabajo:",
+  "nombre": "23.– Trabajo en grupo y equipos de trabajo",
   "paginas": 6.3
  },
  {
-  "nombre": "24.– Desarrollo y gestión de proyectos:",
+  "nombre": "24.– Desarrollo y gestión de proyectos",
   "paginas": 4.9
  },
  {
-  "nombre": "25.– Teletrabajo:",
+  "nombre": "25.– Teletrabajo",
   "paginas": 1.5
  },
  {
@@ -68,151 +64,151 @@
   "paginas": 3.7
  },
  {
-  "nombre": "28.– Gestión de amenazas y vulnerabilidades.",
+  "nombre": "28.– Gestión de amenazas y vulnerabilidades",
   "paginas": 4.8
  },
  {
-  "nombre": "29.– Ciberseguridad.",
+  "nombre": "29.– Ciberseguridad",
   "paginas": 3.8
  },
  {
-  "nombre": "30.– Identificación de usuarios/usuarias. Definición y conceptos:",
+  "nombre": "30.– Identificación de usuarios/usuarias. Definición y conceptos",
   "paginas": 3.8
  },
  {
-  "nombre": "31.– Esquema nacional de seguridad (ENS).",
+  "nombre": "31.– Esquema nacional de seguridad (ENS)",
   "paginas": 6.5
  },
  {
-  "nombre": "32.– GureSeK:",
+  "nombre": "32.– GureSeK",
   "paginas": 5.2
  },
  {
-  "nombre": "33.– RGPD. Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las personas físicas en lo que respecta al tratamiento de datos personales y a la libre circulación de estos datos y por el que se deroga la Directiva 95/46/CE (Reglamento general de protección de datos).",
+  "nombre": "33.– RGPD. Reglamento (UE) (Reglamento general de protección de datos).",
   "paginas": 4.8
  },
  {
-  "nombre": "34.– LOPDGDD: normativa. Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales.",
+  "nombre": "34.– LOPDGDD",
   "paginas": 3.6
  },
  {
-  "nombre": "35.– Entidades relacionadas con la gestión informática en el Sector Público vasco:",
+  "nombre": "35.– Entidades relacionadas con la gestión informática en el Sector Público vasco",
   "paginas": 3.8
  },
  {
-  "nombre": "36.– Estándares tecnológicos del Gobierno Vasco:",
+  "nombre": "36.– Estándares tecnológicos del Gobierno Vasco",
   "paginas": 9.4
  },
  {
-  "nombre": "37.– Sede electrónica del Gobierno Vasco.",
+  "nombre": "37.– Sede electrónica del Gobierno Vasco",
   "paginas": 3.2
  },
  {
-  "nombre": "38.– Aplicaciones móviles (app) dirigidas a la ciudadanía:",
+  "nombre": "38.– Aplicaciones móviles (app) dirigidas a la ciudadanía",
   "paginas": 0
  },
  {
-  "nombre": "CE",
+  "nombre": "01.CE",
   "paginas": 2.4
  },
  {
-  "nombre": "ORG.TERRITORIAL ESTADO",
+  "nombre": "02.ORG.TERRITORIAL ESTADO",
   "paginas": 1.8
  },
  {
-  "nombre": "DERECHO UE",
+  "nombre": "03.DERECHO UE",
   "paginas": 1.4
  },
  {
-  "nombre": "ORG. POLITICA Y ADMIN DE LA CAPV",
+  "nombre": "04.ORG. POLITICA Y ADMIN DE LA CAPV",
   "paginas": 1.4
  },
  {
-  "nombre": "INSTITUCIONES COMUNES, TERR. HISTORICOS Y CONCIERTO ECONOMICO",
+  "nombre": "05.INSTITUCIONES COMUNES, TERR. HISTORICOS Y CONCIERTO ECONOMICO",
   "paginas": 1.2
  },
  {
-  "nombre": "IGUALDAD",
+  "nombre": "06.IGUALDAD",
   "paginas": 2.1
  },
  {
-  "nombre": "ADMON ELECTRONICA SERV DIGITAKES AAPP",
+  "nombre": "07.ADMON ELECTRONICA SERV DIGITAKES AAPP",
   "paginas": 2.5
  },
  {
-  "nombre": "EUSKERA",
+  "nombre": "08.EUSKERA",
   "paginas": 1.7
  },
  {
-  "nombre": "EBEP ADMON CAPV",
+  "nombre": "09.EBEP ADMON CAPV",
   "paginas": 3
  },
  {
-  "nombre": "LOPDGDD RGPD",
+  "nombre": "10.LOPDGDD RGPD",
   "paginas": 1.3
  },
  {
-  "nombre": "PRL",
+  "nombre": "11.PRL",
   "paginas": 1.6
  },
  {
-  "nombre": "PANTALLAS",
+  "nombre": "12.PANTALLAS",
   "paginas": 1.8
  },
  {
-  "nombre": "PRIMEROS AUXILIOS",
+  "nombre": "13.PRIMEROS AUXILIOS",
   "paginas": 1.8
  },
  {
-  "nombre": "GONIERNO ABIERTO",
+  "nombre": "14.GONIERNO ABIERTO",
   "paginas": 1.8
  },
  {
-  "nombre": "DOC ADMIN EXPEDIENTE ELECTRONICO",
+  "nombre": "15.DOC ADMIN EXPEDIENTE ELECTRONICO",
   "paginas": 1.5
  },
  {
-  "nombre": "FIRMA ELECTRONICA",
+  "nombre": "16.FIRMA ELECTRONICA",
   "paginas": 1.5
  },
  {
-  "nombre": "DERECHOS CS Y ACCESO A ARCHIVOS Y REGISTROS",
+  "nombre": "17.DERECHOS CS Y ACCESO A ARCHIVOS Y REGISTROS",
   "paginas": 1.1
  },
  {
-  "nombre": "COMUNICACION",
+  "nombre": "18.COMUNICACION",
   "paginas": 0.9
  },
  {
-  "nombre": "COMUNICACION ORAL Y ATT PUBLICO",
+  "nombre": "19.COMUNICACION ORAL Y ATT PUBLICO",
   "paginas": 1
  },
  {
-  "nombre": "FUENTES DERECHO ADMIN",
+  "nombre": "20.FUENTES DERECHO ADMIN",
   "paginas": 1
  },
  {
-  "nombre": "ORG. ADMIN  Y ORGANOS COLEGIADOS",
+  "nombre": "21.ORG. ADMIN  Y ORGANOS COLEGIADOS",
   "paginas": 1.1
  },
  {
-  "nombre": "ACTO ADMIN EFICACIA SILENCIO NULIDAD ANULABILIDAD",
+  "nombre": "22.ACTO ADMIN EFICACIA SILENCIO NULIDAD ANULABILIDAD",
   "paginas": 1.5
  },
  {
-  "nombre": "PROC ADMIN PRINCIPIOS INTERESADOS ABSTENCION RECUSACION",
+  "nombre": "23.PROC ADMIN PRINCIPIOS INTERESADOS ABSTENCION RECUSACION",
   "paginas": 1.2
  },
  {
-  "nombre": "FASES PROX ADMIN",
+  "nombre": "24.FASES PROX ADMIN",
   "paginas": 1
  },
  {
-  "nombre": "REVISIO ACTOS VIA ADMIN Y RECURSOS",
+  "nombre": "25.REVISIO ACTOS VIA ADMIN Y RECURSOS",
   "paginas": 1.1
  },
  {
-  "nombre": "RESPOSABILIDAD PATRIMONIAL AAPP",
+  "nombre": "26.RESPOSABILIDAD PATRIMONIAL AAPP",
   "paginas": 1.2
  }
 ]

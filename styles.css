@@ -40,3 +40,5 @@ table.gantt{border-collapse:collapse;font-size:12px;user-select:none}
 .gantt td.t1{background:var(--c1)}.gantt td.t2{background:var(--c2)}
 .gantt td.t3{background:var(--c3)}.gantt td.t0{background:var(--c4)}
 @media (min-width:900px){#vp{height:75vh}.pantalla{max-width:1400px}}
+.fila label{display:flex;gap:4px;align-items:center}
+.params input[type=date]{width:150px}

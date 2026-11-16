@@ -1,17 +1,17 @@
 [
  {
-  "id": 1,
-  "nombre": "Resumir",
-  "computa": true
+  "tipo": "estudio",
+  "nombre": "Estudio",
+  "prioridad": 1
  },
  {
-  "id": 2,
-  "nombre": "Tests",
-  "computa": false
+  "tipo": "test",
+  "nombre": "Test",
+  "prioridad": 2
  },
  {
-  "id": 3,
-  "nombre": "Repaso",
-  "computa": false
+  "tipo": "repaso",
+  "nombre": "Repasar",
+  "prioridad": 3
  }
 ]
