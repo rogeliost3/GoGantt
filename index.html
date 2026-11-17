@@ -3,18 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>GoGantt</title>
+<title>GoGantt 1.0.5</title>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
 <!-- PANTALLA PRINCIPAL -->
 <section class="pantalla" id="p-main">
-  <h1>GoGantt v 1.0.4</h1>
+  <h1>GoGantt 1.0.5</h1>
   <div class="botones3">
     <button data-ir="tiempo">No disponible</button>
     <button data-ir="tareas">Tareas</button>
     <button data-ir="temas">Temas</button>
+    <button data-ir="avance">Avance</button>
   </div>
   <div class="params">
     <label>Fecha de inicio <input type="date" data-p="inicio"></label>
@@ -57,6 +58,15 @@
   <div id="ed-temas"></div>
   <button data-add="temas">+ Añadir tema</button>
   <div class="pie"><button data-load="temas">Cargar</button><button data-save="temas">Guardar</button><button data-ir="main">Volver</button></div>
+</section>
+
+<section class="pantalla" id="p-avance" hidden>
+  <h2>Avance y replanificación</h2>
+  <p class="ayuda">Indica lo que llevas hecho de verdad. Los días anteriores a la fecha se conservan (✓) y desde esa fecha se recalcula todo lo que queda.</p>
+  <label class="fila">Replanificar desde <input type="date" id="desde" data-p="desde"></label>
+  <div id="ed-avance"></div>
+  <button id="btnReplan" class="primario">Replanificar desde esa fecha</button>
+  <div class="pie"><button id="btnRellenar">Rellenar con lo planificado</button><button id="btnCero">Poner a cero</button><button data-ir="main">Volver</button></div>
 </section>
 
 <script src="app.js"></script>

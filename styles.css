@@ -13,7 +13,7 @@ button,input,select{font:inherit;color:inherit;background:var(--card);border:1px
 button{cursor:pointer;min-height:40px}
 button.primario{background:var(--ac);color:#fff;width:100%;margin:8px 0;border:0}
 button:disabled{opacity:.4;cursor:not-allowed}
-.botones3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.botones3{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
 .params{display:grid;gap:6px;margin:10px 0}
 .params label{display:flex;justify-content:space-between;align-items:center;gap:8px}
 .params input[type=number]{width:80px}

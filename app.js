@@ -12,8 +12,8 @@ const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '
 // Convierte 2026-11-12 en 12/11/2026.
 const fmt = f => f.split('-').reverse().join('/');
 const DEF_TAREAS = [{ tipo: 'estudio', nombre: 'Estudio', prioridad: 1 }, { tipo: 'test', nombre: 'Test', prioridad: 2 }, { tipo: 'repaso', nombre: 'Repasar', prioridad: 3 }];
-const DEF_PARAMS = { inicio: hoy(), fin: '', horas: 3, maxPagHora: 4, x: 3, y: 5 };
-const estado = { tiempo: [], tareas: clonar(DEF_TAREAS), temas: [], params: { ...DEF_PARAMS }, gantt: null };
+const DEF_PARAMS = { desde: '', inicio: hoy(), fin: '', horas: 3, maxPagHora: 4, x: 3, y: 5 };
+const estado = { tiempo: [], tareas: clonar(DEF_TAREAS), temas: [], avance: [], params: { ...DEF_PARAMS }, gantt: null };
 // Nombre editable de una tarea según su tipo (estudio, test, repaso).
 const nombreDe = tipo => (estado.tareas.find(t => t.tipo === tipo) || { nombre: tipo }).nombre;
 // Descripción de cada tipo de hora del Gantt y su abreviatura/color.
@@ -40,7 +40,7 @@ const idbGet = k => new Promise((ok, ko) => { const q = db.transaction('kv').obj
 const idbSet = (k, v) => new Promise((ok, ko) => { const t = db.transaction('kv', 'readwrite'); t.objectStore('kv').put(v, k); t.oncomplete = ok; t.onerror = () => ko(t.error); });
 // Carga los datos guardados y migra los de la versión anterior.
 async function cargarTodo() {
-  for (const k of ['tiempo', 'tareas', 'temas', 'params', 'gantt']) { const v = await idbGet(k); if (v !== undefined) estado[k] = v; }
+  for (const k of ['tiempo', 'tareas', 'temas', 'avance', 'params', 'gantt']) { const v = await idbGet(k); if (v !== undefined) estado[k] = v; }
   estado.params = { ...DEF_PARAMS, ...estado.params };
   if (!estado.tareas.every(t => t.tipo)) estado.tareas = clonar(DEF_TAREAS);
   estado.tiempo = estado.tiempo.some(d => 'horas' in d) ? [] : estado.tiempo.filter(d => d.fecha);
@@ -80,9 +80,32 @@ function ir(p) {
   document.querySelectorAll('.pantalla').forEach(s => s.hidden = s.id !== 'p-' + p);
   p === 'main' ? refrescarMain() : pintarEditor(p);
 }
+// Asegura una fila de avance por cada tema.
+function syncAvance() { const a = estado.avance; while (a.length < estado.temas.length) a.push({ estudiadas: 0, test: false }); a.length = estado.temas.length; }
+// Rellena el avance con lo que el Gantt actual planificaba antes de la fecha de replanificación.
+function rellenarPlan() {
+  const g = estado.gantt, desde = estado.params.desde || hoy(); if (!g) return alert('Primero calcula el Gantt.');
+  syncAvance();
+  estado.avance.forEach((r, i) => {
+    const pas = g.slots.filter(s => s.fecha < desde && s.items.some(x => x.i === i));
+    r.estudiadas = Math.min(+estado.temas[i].paginas, Math.round(pas.filter(s => s.tipo === 'estudio').reduce((a, s) => a + s.items[0].pag, 0) * 10) / 10);
+    r.test = pas.some(s => s.tipo === 'test');
+  });
+  guardar('avance'); pintarEditor('avance');
+}
+// Pone el avance a cero (vuelve a planificar todo el temario).
+function avanceCero() { estado.avance = []; syncAvance(); guardar('avance'); pintarEditor('avance'); }
 // Dibuja el editor de una tabla.
 function pintarEditor(t) {
   let h = '';
+  if (t === 'avance') {
+    syncAvance(); $('#desde').value = estado.params.desde || hoy();
+    $('#ed-avance').innerHTML = estado.avance.map((r, i) => { const a = `data-t="avance" data-i="${i}"`, tm = estado.temas[i];
+      return `<div class="fila"><span class="gr">${esc(tm.nombre)} <small>(${tm.paginas} págs)</small></span>
+      <input type="number" min="0" step="any" max="${tm.paginas}" ${a} data-f="estudiadas" value="${r.estudiadas}"> págs estudiadas
+      <label><input type="checkbox" ${a} data-f="test"${r.test ? ' checked' : ''}> test hecho</label></div>`; }).join('');
+    return;
+  }
   estado[t].forEach((r, i) => {
     const a = `data-t="${t}" data-i="${i}"`, del = `<button data-del="${t}" data-i="${i}">✕</button>`;
     if (t === 'tiempo') h += `<div class="fila"><label>Desde <input type="date" ${a} data-f="fecha" value="${r.fecha}"></label>
@@ -90,7 +113,7 @@ function pintarEditor(t) {
     else if (t === 'tareas') h += `<div class="fila"><input class="gr" ${a} data-f="nombre" value="${esc(r.nombre)}">
       <label>Prioridad <input type="number" min="1" max="9" ${a} data-f="prioridad" value="${r.prioridad}"></label></div>`;
     else h += `<div class="fila"><input class="gr" ${a} data-f="nombre" value="${esc(r.nombre)}" placeholder="Tema">
-      <input type="number" min="1" ${a} data-f="paginas" value="${r.paginas}"> págs ${del}</div>`;
+      <input type="number" min="0.1" step="any" ${a} data-f="paginas" value="${r.paginas}"> págs ${del}</div>`;
   });
   $('#ed-' + t).innerHTML = h;
 }
@@ -107,8 +130,8 @@ function alCambiar(e) {
   const el = e.target, d = el.dataset;
   if (d.p) { estado.params[d.p] = el.type === 'number' ? +el.value : el.value; guardar('params'); return actualizarBoton(); }
   if (!d.t) return;
-  const r = estado[d.t][+d.i], num = d.f === 'paginas' || d.f === 'prioridad';
-  r[d.f] = num ? Math.max(0, +el.value || 0) : el.value;
+  const r = estado[d.t][+d.i], num = d.f === 'paginas' || d.f === 'prioridad' || d.f === 'estudiadas';
+  r[d.f] = el.type === 'checkbox' ? el.checked : num ? Math.max(0, +el.value || 0) : el.value;
   guardar(d.t);
 }
 // Carga una tabla desde un archivo JSON.
@@ -128,8 +151,12 @@ function faltan() {
   if (!(P.horas >= 2)) f.push('al menos 2 horas diarias');
   return f;
 }
+// Redondea a 2 decimales (evita restos como 1.7000000000000002).
+const r2 = v => Math.round(v * 100) / 100;
+// ¿Hay avance indicado y un Gantt previo sobre el que replanificar?
+const hayAvance = () => !!estado.gantt && estado.gantt.temas.length === estado.temas.length && estado.avance.some(r => r.estudiadas > 0 || r.test);
 // Activa o desactiva el botón Calcular y muestra qué falta.
-function actualizarBoton() { const f = faltan(); $('#btnCalc').disabled = f.length > 0; $('#faltan').textContent = f.length ? 'Falta: ' + f.join(', ') : ''; }
+function actualizarBoton() { const f = faltan(); $('#btnCalc').disabled = f.length > 0; $('#faltan').textContent = f.length ? 'Falta: ' + f.join(', ') : hayAvance() ? `Se tendrá en cuenta tu avance: se replanifica desde el ${fmt(estado.params.desde || hoy())}. Para calcular desde cero: Avance → Poner a cero.` : ''; }
 // Refresca parámetros, botón y Gantt al volver a la principal.
 function refrescarMain() {
   document.querySelectorAll('[data-p]').forEach(i => i.value = estado.params[i.dataset.p]);
@@ -141,10 +168,10 @@ const pausa = () => new Promise(r => setTimeout(r, 0));
 
 /* ===== Algoritmo de planificación ===== */
 // Lista los días entre inicio y fin, quitando los no disponibles.
-function diasDisponibles() {
+function diasDisponibles(desde) {
   const P = estado.params, ex = new Set();
   estado.tiempo.forEach(r => { if (!r.fecha) return; const fin = r.hasta && r.hasta >= r.fecha ? r.hasta : r.fecha; for (let f = r.fecha; f <= fin; f = sumaDias(f, 1)) ex.add(f); });
-  const dias = []; for (let f = P.inicio; f <= P.fin; f = sumaDias(f, 1)) if (!ex.has(f)) dias.push(f);
+  const dias = []; for (let f = desde && desde > P.inicio ? desde : P.inicio; f <= P.fin; f = sumaDias(f, 1)) if (!ex.has(f)) dias.push(f);
   return dias;
 }
 // Intenta colocar todo el plan con unas opciones o y un ritmo de qm págs/hora; devuelve las horas por día, o null si no cabe.
@@ -152,7 +179,7 @@ function simular(o, qm) {
   const { dias, H, temas } = o, nE = dias.length - o.y, g = [[]];
   let d = 0, pend = null, blq = [], gi = 0;
   // Decide si el grupo nº gi lleva repaso: se hacen o.k repasos repartidos de forma uniforme entre los m grupos posibles.
-  const hacerBloque = n => { const m = Math.floor(temas.length / o.x); return o.k >= m || Math.floor(n * o.k / m) > Math.floor((n - 1) * o.k / m); };
+  const hacerBloque = n => { const m = Math.floor(temas.filter(t => t.pag > 0 || (o.test && t.pend !== false)).length / o.x); return o.k >= m || Math.floor(n * o.k / m) > Math.floor((n - 1) * o.k / m); };
   if (nE <= 0) return null;
   // Pasa al día siguiente; si hay un test pendiente de repetir, ocupa su primera hora.
   const nuevoDia = () => { if (++d >= nE) throw 0; g[d] = []; if (pend != null) { g[d].push({ tipo: 'repTest', items: [{ i: pend, pag: 0 }] }); pend = null; } };
@@ -160,14 +187,17 @@ function simular(o, qm) {
   const poner = (tipo, items) => { if (g[d].length >= H) nuevoDia(); g[d].push({ tipo, items }); };
   try {
     temas.forEach((t, i) => {
+      // Replanificación: un tema sin páginas pendientes solo necesita su test (si no está hecho).
+      const hazTest = o.test && (t.pag > 0 || t.pend !== false);
+      if (!(t.pag > 0) && !hazTest) return;
       if (g[d].length >= H) nuevoDia();
       // Estudio al máximo ritmo: qm págs por hora y, en la última hora del tema, lo que quede.
-      const pags = Array.from({ length: Math.ceil(t.pag / qm) }, (_, k) => Math.min(qm, t.pag - k * qm));
+      const pags = Array.from({ length: Math.ceil(t.pag / qm) }, (_, k) => Math.min(qm, r2(t.pag - k * qm)));
       // Si la última hora quedaría con 1 sola página, se suma a la hora anterior (se supera el máximo en esa hora).
       if (pags.length > 1 && pags[pags.length - 1] <= 1) pags.splice(-2, 2, pags[pags.length - 2] + pags[pags.length - 1]);
       pags.forEach(pag => poner('estudio', [{ i, pag }]));
       // El test va justo después del estudio (cae en la última hora del día cuando encaja); la siguiente tarea ocupa las horas que sobren.
-      if (o.test) { poner('test', [{ i, pag: 0 }]); if (o.repTest) pend = i; }
+      if (hazTest) { poner('test', [{ i, pag: 0 }]); if (o.repTest) pend = i; }
       blq.push(i);
       if (o.bloques && blq.length >= o.x && (++gi, hacerBloque(gi))) {
         // Repaso por bloques: una sola hora de resúmenes de los x temas y después un test de repaso por tema, sin importar cuántos días ocupe. Empieza justo tras el último test.
@@ -194,14 +224,18 @@ function describirRecortes(c, o0) {
   return m;
 }
 // Prueba planes de más completo a más recortado (empezando por la tarea de prioridad más baja) y elige el primero que cabe.
-async function calcular() {
-  const P = estado.params;
+async function calcular(replan) {
+  const P = estado.params, desde = replan ? (P.desde || hoy()) : '';
+  if (replan && (!estado.gantt || estado.gantt.temas.length !== estado.temas.length)) return alert('Primero calcula el Gantt completo (sin cambiar la lista de temas).');
+  syncAvance();
   $('#btnCalc').disabled = true; $('#exportes').hidden = true; progreso(0);
-  const dias = diasDisponibles(), H = Math.max(2, Math.floor(P.horas)), max = Math.max(1, Math.floor(P.maxPagHora));
-  const temas = estado.temas.map(t => ({ nombre: t.nombre, pag: Math.max(1, Math.round(+t.paginas)) }));
-  const total = temas.reduce((a, t) => a + t.pag, 0);
-  const o0 = { dias, H, temas, x: Math.max(1, Math.floor(P.x)), y: Math.max(0, Math.floor(P.y)), bloques: true, repTest: true, test: true };
-  o0.k = Math.floor(temas.length / o0.x);
+  const dias = diasDisponibles(desde), H = Math.max(2, Math.floor(P.horas)), max = Math.max(1, Math.floor(P.maxPagHora));
+  const temas = estado.temas.map(t => ({ nombre: t.nombre, pag: r2(Math.max(0.1, +t.paginas)) }));
+  // Páginas pendientes de cada tema: las totales menos las ya estudiadas (solo al replanificar).
+  const sim = temas.map((t, i) => replan ? { ...t, pag: (rem => rem < 0.05 ? 0 : rem)(r2(Math.max(0, t.pag - estado.avance[i].estudiadas))), pend: !estado.avance[i].test } : t);
+  const total = sim.reduce((a, t) => a + t.pag, 0);
+  const o0 = { dias, H, temas: sim, x: Math.max(1, Math.floor(P.x)), y: Math.max(0, Math.floor(P.y)), bloques: true, repTest: true, test: true };
+  o0.k = Math.floor(sim.filter(t => t.pag > 0 || t.pend !== false).length / o0.x);
   const cands = [o0]; let o = o0;
   [...estado.tareas].sort((a, b) => b.prioridad - a.prioridad).forEach(t => {
     if (t.tipo === 'repaso') {
@@ -231,10 +265,14 @@ async function calcular() {
   avisos.push(`Se estudia al ritmo máximo de ${res.qm} págs/hora.`);
   const exc = res.g.flat().filter(x => x.tipo === 'estudio' && x.items[0].pag > max).length;
   if (exc) avisos.push(`En ${exc} hora(s) se superan las ${max} págs/hora para no dedicar una hora entera a una sola página.`);
-  const slots = []; res.g.forEach((s, di) => s.forEach((x, h) => slots.push({ di, h, fecha: dias[di], tipo: x.tipo, items: x.items })));
+  // Al replanificar se conservan los días anteriores a la fecha y se añade el plan nuevo a continuación.
+  const diasPas = replan ? estado.gantt.dias.filter(d => d.fecha < desde) : [], off = diasPas.length;
+  const slots = replan ? estado.gantt.slots.filter(s => s.fecha < desde) : [];
+  if (replan) avisos.splice(1, 0, `Plan recalculado desde el ${fmt(desde)} con el avance indicado.`);
+  res.g.forEach((s, di) => s.forEach((x, h) => slots.push({ di: di + off, h, fecha: dias[di], tipo: x.tipo, items: x.items })));
   const tem = temas.map((t, i) => { const e = slots.filter(s => s.tipo === 'estudio' && s.items[0].i === i);
     return { nombre: t.nombre, pag: t.pag, horas: e.length, ini: e[0] && e[0].fecha, fin: e.length && e[e.length - 1].fecha }; });
-  estado.gantt = { v: 2, generado: new Date().toISOString(), qm: res.qm, avisos, dias: dias.map(f => ({ fecha: f, horas: H })), slots, temas: tem };
+  estado.gantt = { v: 2, generado: new Date().toISOString(), qm: res.qm, avisos, desde, dias: [...diasPas, ...dias.map(f => ({ fecha: f, horas: H }))], slots, temas: tem };
   await guardar('gantt'); progreso(100); pintarGantt();
   try { await guardarJSON('gantt.json', estado.gantt); } catch (e) { console.error(e); }
 }
@@ -246,7 +284,7 @@ function tablaGantt(xls) {
   const bd = 'border:1px solid #888;', bd2 = bd + 'border-bottom:2px solid #333;';
   const cab = xls ? ` style="${bd}background:#dde3f0;font-weight:bold;text-align:center"` : '';
   let h = '<table class="gantt"' + (xls ? ' border="1" style="border-collapse:collapse"' : '') + `><thead><tr><th class="tm" rowspan="2"${xls ? ` style="${bd}background:#dde3f0;font-weight:bold"` : ''}>Tema</th>` +
-    g.dias.map(d => `<th colspan="${d.horas}"${cab}>${fmt(d.fecha)}</th>`).join('') + '</tr><tr>' + g.slots.map(s => `<th${cab}>${s.h + 1}</th>`).join('') + '</tr></thead><tbody>';
+    g.dias.map(d => `<th colspan="${d.horas}"${cab}>${fmt(d.fecha)}${g.desde && d.fecha < g.desde ? ' ✓' : ''}</th>`).join('') + '</tr><tr>' + g.slots.map(s => `<th${cab}>${s.h + 1}</th>`).join('') + '</tr></thead><tbody>';
   const fila = (i, nombre) => {
     h += `<tr><th class="tm"${xls ? ' style="border:2px solid #333;background:#f4f4f4;text-align:left;vertical-align:top"' : ''}>${nombre}</th>`;
     g.slots.forEach(s => {
@@ -312,7 +350,7 @@ document.addEventListener('click', e => {
   else if (d.save) guardarJSON(d.save + '.json', estado[d.save]); else if (d.load) cargarTabla(d.load);
 });
 document.addEventListener('change', alCambiar);
-document.addEventListener('input', e => { const d = e.target.dataset, t = e.target.type; if ((d.p && t === 'number') || d.f === 'nombre' || d.f === 'paginas' || d.f === 'prioridad') alCambiar(e); });
-$('#btnCalc').onclick = calcular; $('#btnXls').onclick = exportarExcel; $('#btnLista').onclick = exportarListado;
+document.addEventListener('input', e => { const d = e.target.dataset, t = e.target.type; if ((d.p && t === 'number') || d.f === 'nombre' || d.f === 'paginas' || d.f === 'prioridad' || d.f === 'estudiadas') alCambiar(e); });
+$('#btnCalc').onclick = () => calcular(hayAvance()); $('#btnReplan').onclick = () => { ir('main'); calcular(true); }; $('#btnRellenar').onclick = rellenarPlan; $('#btnCero').onclick = avanceCero; $('#btnXls').onclick = exportarExcel; $('#btnLista').onclick = exportarListado;
 // Inicia la aplicación: abre la BD, carga datos y muestra la pantalla principal.
 (async function iniciar() { try { await abrirDB(); await cargarTodo(); } catch (e) { console.error(e); } ir('main'); })();
