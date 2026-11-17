@@ -1,9 +1,9 @@
 {
  "v": 2,
- "generado": "2026-11-16T13:48:50.719Z",
+ "generado": "2026-11-17T11:02:13.070Z",
  "qm": 4,
  "avisos": [
-  "El tiempo no alcanzaba para todo el plan. Se ha recortado: días de repaso final reducidos de 5 a 0; solo se hacen 6 de los 13 repasos por bloques.",
+  "El tiempo no alcanzaba para todo el plan. Se ha recortado: días de repaso final reducidos de 5 a 1; solo se hacen 8 de los 13 repasos por bloques.",
   "Se estudia al ritmo máximo de 4 págs/hora.",
   "En 8 hora(s) se superan las 4 págs/hora para no dedicar una hora entera a una sola página."
  ],
@@ -694,11 +694,23 @@
    "di": 11,
    "h": 1,
    "fecha": "2026-12-01",
-   "tipo": "estudio",
+   "tipo": "repResumen",
    "items": [
     {
-     "i": 8,
-     "pag": 4
+     "i": 4,
+     "pag": 0
+    },
+    {
+     "i": 5,
+     "pag": 0
+    },
+    {
+     "i": 6,
+     "pag": 0
+    },
+    {
+     "i": 7,
+     "pag": 0
     }
    ]
   },
@@ -706,11 +718,11 @@
    "di": 11,
    "h": 2,
    "fecha": "2026-12-01",
-   "tipo": "estudio",
+   "tipo": "testBloque",
    "items": [
     {
-     "i": 8,
-     "pag": 2
+     "i": 4,
+     "pag": 0
     }
    ]
   },
@@ -718,7 +730,31 @@
    "di": 12,
    "h": 0,
    "fecha": "2026-12-02",
-   "tipo": "repTest",
+   "tipo": "testBloque",
+   "items": [
+    {
+     "i": 5,
+     "pag": 0
+    }
+   ]
+  },
+  {
+   "di": 12,
+   "h": 1,
+   "fecha": "2026-12-02",
+   "tipo": "testBloque",
+   "items": [
+    {
+     "i": 6,
+     "pag": 0
+    }
+   ]
+  },
+  {
+   "di": 12,
+   "h": 2,
+   "fecha": "2026-12-02",
+   "tipo": "testBloque",
    "items": [
     {
      "i": 7,
@@ -727,9 +763,33 @@
    ]
   },
   {
-   "di": 12,
+   "di": 13,
+   "h": 0,
+   "fecha": "2026-12-03",
+   "tipo": "estudio",
+   "items": [
+    {
+     "i": 8,
+     "pag": 4
+    }
+   ]
+  },
+  {
+   "di": 13,
    "h": 1,
-   "fecha": "2026-12-02",
+   "fecha": "2026-12-03",
+   "tipo": "estudio",
+   "items": [
+    {
+     "i": 8,
+     "pag": 2
+    }
+   ]
+  },
+  {
+   "di": 13,
+   "h": 2,
+   "fecha": "2026-12-03",
    "tipo": "test",
    "items": [
     {
@@ -739,21 +799,9 @@
    ]
   },
   {
-   "di": 12,
-   "h": 2,
-   "fecha": "2026-12-02",
-   "tipo": "estudio",
-   "items": [
-    {
-     "i": 9,
-     "pag": 5
-    }
-   ]
-  },
-  {
-   "di": 13,
+   "di": 14,
    "h": 0,
-   "fecha": "2026-12-03",
+   "fecha": "2026-12-04",
    "tipo": "repTest",
    "items": [
     {
@@ -763,9 +811,21 @@
    ]
   },
   {
-   "di": 13,
+   "di": 14,
    "h": 1,
-   "fecha": "2026-12-03",
+   "fecha": "2026-12-04",
+   "tipo": "estudio",
+   "items": [
+    {
+     "i": 9,
+     "pag": 5
+    }
+   ]
+  },
+  {
+   "di": 14,
+   "h": 2,
+   "fecha": "2026-12-04",
    "tipo": "test",
    "items": [
     {
@@ -775,9 +835,21 @@
    ]
   },
   {
-   "di": 13,
-   "h": 2,
-   "fecha": "2026-12-03",
+   "di": 15,
+   "h": 0,
+   "fecha": "2026-12-09",
+   "tipo": "repTest",
+   "items": [
+    {
+     "i": 9,
+     "pag": 0
+    }
+   ]
+  },
+  {
+   "di": 15,
+   "h": 1,
+   "fecha": "2026-12-09",
    "tipo": "estudio",
    "items": [
     {
@@ -787,21 +859,9 @@
    ]
   },
   {
-   "di": 14,
-   "h": 0,
-   "fecha": "2026-12-04",
-   "tipo": "repTest",
-   "items": [
-    {
-     "i": 9,
-     "pag": 0
-    }
-   ]
-  },
-  {
-   "di": 14,
-   "h": 1,
-   "fecha": "2026-12-04",
+   "di": 15,
+   "h": 2,
+   "fecha": "2026-12-09",
    "tipo": "test",
    "items": [
     {
@@ -811,9 +871,21 @@
    ]
   },
   {
-   "di": 14,
-   "h": 2,
-   "fecha": "2026-12-04",
+   "di": 16,
+   "h": 0,
+   "fecha": "2026-12-10",
+   "tipo": "repTest",
+   "items": [
+    {
+     "i": 10,
+     "pag": 0
+    }
+   ]
+  },
+  {
+   "di": 16,
+   "h": 1,
+   "fecha": "2026-12-10",
    "tipo": "estudio",
    "items": [
     {
@@ -823,21 +895,9 @@
    ]
   },
   {
-   "di": 15,
-   "h": 0,
-   "fecha": "2026-12-09",
-   "tipo": "repTest",
-   "items": [
-    {
-     "i": 10,
-     "pag": 0
-    }
-   ]
-  },
-  {
-   "di": 15,
-   "h": 1,
-   "fecha": "2026-12-09",
+   "di": 16,
+   "h": 2,
+   "fecha": "2026-12-10",
    "tipo": "estudio",
    "items": [
     {
@@ -847,9 +907,9 @@
    ]
   },
   {
-   "di": 15,
-   "h": 2,
-   "fecha": "2026-12-09",
+   "di": 17,
+   "h": 0,
+   "fecha": "2026-12-11",
    "tipo": "test",
    "items": [
     {
@@ -859,105 +919,9 @@
    ]
   },
   {
-   "di": 16,
-   "h": 0,
-   "fecha": "2026-12-10",
-   "tipo": "repResumen",
-   "items": [
-    {
-     "i": 8,
-     "pag": 0
-    },
-    {
-     "i": 9,
-     "pag": 0
-    },
-    {
-     "i": 10,
-     "pag": 0
-    },
-    {
-     "i": 11,
-     "pag": 0
-    }
-   ]
-  },
-  {
-   "di": 16,
-   "h": 1,
-   "fecha": "2026-12-10",
-   "tipo": "testBloque",
-   "items": [
-    {
-     "i": 8,
-     "pag": 0
-    }
-   ]
-  },
-  {
-   "di": 16,
-   "h": 2,
-   "fecha": "2026-12-10",
-   "tipo": "testBloque",
-   "items": [
-    {
-     "i": 9,
-     "pag": 0
-    }
-   ]
-  },
-  {
-   "di": 17,
-   "h": 0,
-   "fecha": "2026-12-11",
-   "tipo": "repResumen",
-   "items": [
-    {
-     "i": 8,
-     "pag": 0
-    },
-    {
-     "i": 9,
-     "pag": 0
-    },
-    {
-     "i": 10,
-     "pag": 0
-    },
-    {
-     "i": 11,
-     "pag": 0
-    }
-   ]
-  },
-  {
    "di": 17,
    "h": 1,
    "fecha": "2026-12-11",
-   "tipo": "testBloque",
-   "items": [
-    {
-     "i": 10,
-     "pag": 0
-    }
-   ]
-  },
-  {
-   "di": 17,
-   "h": 2,
-   "fecha": "2026-12-11",
-   "tipo": "testBloque",
-   "items": [
-    {
-     "i": 11,
-     "pag": 0
-    }
-   ]
-  },
-  {
-   "di": 18,
-   "h": 0,
-   "fecha": "2026-12-12",
    "tipo": "estudio",
    "items": [
     {
@@ -967,9 +931,9 @@
    ]
   },
   {
-   "di": 18,
-   "h": 1,
-   "fecha": "2026-12-12",
+   "di": 17,
+   "h": 2,
+   "fecha": "2026-12-11",
    "tipo": "test",
    "items": [
     {
@@ -980,7 +944,19 @@
   },
   {
    "di": 18,
-   "h": 2,
+   "h": 0,
+   "fecha": "2026-12-12",
+   "tipo": "repTest",
+   "items": [
+    {
+     "i": 12,
+     "pag": 0
+    }
+   ]
+  },
+  {
+   "di": 18,
+   "h": 1,
    "fecha": "2026-12-12",
    "tipo": "estudio",
    "items": [
@@ -991,10 +967,118 @@
    ]
   },
   {
+   "di": 18,
+   "h": 2,
+   "fecha": "2026-12-12",
+   "tipo": "test",
+   "items": [
+    {
+     "i": 13,
+     "pag": 0
+    }
+   ]
+  },
+  {
    "di": 19,
    "h": 0,
    "fecha": "2026-12-13",
    "tipo": "repTest",
+   "items": [
+    {
+     "i": 13,
+     "pag": 0
+    }
+   ]
+  },
+  {
+   "di": 19,
+   "h": 1,
+   "fecha": "2026-12-13",
+   "tipo": "estudio",
+   "items": [
+    {
+     "i": 14,
+     "pag": 4
+    }
+   ]
+  },
+  {
+   "di": 19,
+   "h": 2,
+   "fecha": "2026-12-13",
+   "tipo": "test",
+   "items": [
+    {
+     "i": 14,
+     "pag": 0
+    }
+   ]
+  },
+  {
+   "di": 20,
+   "h": 0,
+   "fecha": "2026-12-14",
+   "tipo": "repTest",
+   "items": [
+    {
+     "i": 14,
+     "pag": 0
+    }
+   ]
+  },
+  {
+   "di": 20,
+   "h": 1,
+   "fecha": "2026-12-14",
+   "tipo": "estudio",
+   "items": [
+    {
+     "i": 15,
+     "pag": 4
+    }
+   ]
+  },
+  {
+   "di": 20,
+   "h": 2,
+   "fecha": "2026-12-14",
+   "tipo": "test",
+   "items": [
+    {
+     "i": 15,
+     "pag": 0
+    }
+   ]
+  },
+  {
+   "di": 21,
+   "h": 0,
+   "fecha": "2026-12-15",
+   "tipo": "repResumen",
+   "items": [
+    {
+     "i": 12,
+     "pag": 0
+    },
+    {
+     "i": 13,
+     "pag": 0
+    },
+    {
+     "i": 14,
+     "pag": 0
+    },
+    {
+     "i": 15,
+     "pag": 0
+    }
+   ]
+  },
+  {
+   "di": 21,
+   "h": 1,
+   "fecha": "2026-12-15",
+   "tipo": "testBloque",
    "items": [
     {
      "i": 12,
@@ -1003,10 +1087,10 @@
    ]
   },
   {
-   "di": 19,
-   "h": 1,
-   "fecha": "2026-12-13",
-   "tipo": "test",
+   "di": 21,
+   "h": 2,
+   "fecha": "2026-12-15",
+   "tipo": "testBloque",
    "items": [
     {
      "i": 13,
@@ -1015,34 +1099,10 @@
    ]
   },
   {
-   "di": 19,
-   "h": 2,
-   "fecha": "2026-12-13",
-   "tipo": "estudio",
-   "items": [
-    {
-     "i": 14,
-     "pag": 4
-    }
-   ]
-  },
-  {
-   "di": 20,
+   "di": 22,
    "h": 0,
-   "fecha": "2026-12-14",
-   "tipo": "repTest",
-   "items": [
-    {
-     "i": 13,
-     "pag": 0
-    }
-   ]
-  },
-  {
-   "di": 20,
-   "h": 1,
-   "fecha": "2026-12-14",
-   "tipo": "test",
+   "fecha": "2026-12-16",
+   "tipo": "testBloque",
    "items": [
     {
      "i": 14,
@@ -1051,34 +1111,10 @@
    ]
   },
   {
-   "di": 20,
-   "h": 2,
-   "fecha": "2026-12-14",
-   "tipo": "estudio",
-   "items": [
-    {
-     "i": 15,
-     "pag": 4
-    }
-   ]
-  },
-  {
-   "di": 21,
-   "h": 0,
-   "fecha": "2026-12-15",
-   "tipo": "repTest",
-   "items": [
-    {
-     "i": 14,
-     "pag": 0
-    }
-   ]
-  },
-  {
-   "di": 21,
+   "di": 22,
    "h": 1,
-   "fecha": "2026-12-15",
-   "tipo": "test",
+   "fecha": "2026-12-16",
+   "tipo": "testBloque",
    "items": [
     {
      "i": 15,
@@ -1087,9 +1123,9 @@
    ]
   },
   {
-   "di": 21,
+   "di": 22,
    "h": 2,
-   "fecha": "2026-12-15",
+   "fecha": "2026-12-16",
    "tipo": "estudio",
    "items": [
     {
@@ -1099,21 +1135,9 @@
    ]
   },
   {
-   "di": 22,
+   "di": 23,
    "h": 0,
-   "fecha": "2026-12-16",
-   "tipo": "repTest",
-   "items": [
-    {
-     "i": 15,
-     "pag": 0
-    }
-   ]
-  },
-  {
-   "di": 22,
-   "h": 1,
-   "fecha": "2026-12-16",
+   "fecha": "2026-12-17",
    "tipo": "test",
    "items": [
     {
@@ -1123,9 +1147,9 @@
    ]
   },
   {
-   "di": 22,
-   "h": 2,
-   "fecha": "2026-12-16",
+   "di": 23,
+   "h": 1,
+   "fecha": "2026-12-17",
    "tipo": "estudio",
    "items": [
     {
@@ -1136,19 +1160,7 @@
   },
   {
    "di": 23,
-   "h": 0,
-   "fecha": "2026-12-17",
-   "tipo": "repTest",
-   "items": [
-    {
-     "i": 16,
-     "pag": 0
-    }
-   ]
-  },
-  {
-   "di": 23,
-   "h": 1,
+   "h": 2,
    "fecha": "2026-12-17",
    "tipo": "test",
    "items": [
@@ -1159,9 +1171,21 @@
    ]
   },
   {
-   "di": 23,
-   "h": 2,
-   "fecha": "2026-12-17",
+   "di": 24,
+   "h": 0,
+   "fecha": "2026-12-21",
+   "tipo": "repTest",
+   "items": [
+    {
+     "i": 17,
+     "pag": 0
+    }
+   ]
+  },
+  {
+   "di": 24,
+   "h": 1,
+   "fecha": "2026-12-21",
    "tipo": "estudio",
    "items": [
     {
@@ -1172,37 +1196,13 @@
   },
   {
    "di": 24,
-   "h": 0,
-   "fecha": "2026-12-21",
-   "tipo": "repTest",
-   "items": [
-    {
-     "i": 17,
-     "pag": 0
-    }
-   ]
-  },
-  {
-   "di": 24,
-   "h": 1,
+   "h": 2,
    "fecha": "2026-12-21",
    "tipo": "test",
    "items": [
     {
      "i": 18,
      "pag": 0
-    }
-   ]
-  },
-  {
-   "di": 24,
-   "h": 2,
-   "fecha": "2026-12-21",
-   "tipo": "estudio",
-   "items": [
-    {
-     "i": 19,
-     "pag": 4
     }
    ]
   },
@@ -1221,6 +1221,18 @@
   {
    "di": 25,
    "h": 1,
+   "fecha": "2026-12-22",
+   "tipo": "estudio",
+   "items": [
+    {
+     "i": 19,
+     "pag": 4
+    }
+   ]
+  },
+  {
+   "di": 25,
+   "h": 2,
    "fecha": "2026-12-22",
    "tipo": "estudio",
    "items": [
@@ -1231,9 +1243,9 @@
    ]
   },
   {
-   "di": 25,
-   "h": 2,
-   "fecha": "2026-12-22",
+   "di": 26,
+   "h": 0,
+   "fecha": "2026-12-23",
    "tipo": "test",
    "items": [
     {
@@ -1244,7 +1256,7 @@
   },
   {
    "di": 26,
-   "h": 0,
+   "h": 1,
    "fecha": "2026-12-23",
    "tipo": "repResumen",
    "items": [
@@ -1268,24 +1280,12 @@
   },
   {
    "di": 26,
-   "h": 1,
-   "fecha": "2026-12-23",
-   "tipo": "testBloque",
-   "items": [
-    {
-     "i": 16,
-     "pag": 0
-    }
-   ]
-  },
-  {
-   "di": 26,
    "h": 2,
    "fecha": "2026-12-23",
    "tipo": "testBloque",
    "items": [
     {
-     "i": 17,
+     "i": 16,
      "pag": 0
     }
    ]
@@ -1294,22 +1294,10 @@
    "di": 27,
    "h": 0,
    "fecha": "2026-12-28",
-   "tipo": "repResumen",
+   "tipo": "testBloque",
    "items": [
     {
-     "i": 16,
-     "pag": 0
-    },
-    {
      "i": 17,
-     "pag": 0
-    },
-    {
-     "i": 18,
-     "pag": 0
-    },
-    {
-     "i": 19,
      "pag": 0
     }
    ]
@@ -1678,22 +1666,10 @@
    "di": 37,
    "h": 0,
    "fecha": "2027-01-12",
-   "tipo": "repResumen",
+   "tipo": "testBloque",
    "items": [
     {
-     "i": 24,
-     "pag": 0
-    },
-    {
-     "i": 25,
-     "pag": 0
-    },
-    {
      "i": 26,
-     "pag": 0
-    },
-    {
-     "i": 27,
      "pag": 0
     }
    ]
@@ -1705,7 +1681,7 @@
    "tipo": "testBloque",
    "items": [
     {
-     "i": 26,
+     "i": 27,
      "pag": 0
     }
    ]
@@ -1714,18 +1690,6 @@
    "di": 37,
    "h": 2,
    "fecha": "2027-01-12",
-   "tipo": "testBloque",
-   "items": [
-    {
-     "i": 27,
-     "pag": 0
-    }
-   ]
-  },
-  {
-   "di": 38,
-   "h": 0,
-   "fecha": "2027-01-13",
    "tipo": "estudio",
    "items": [
     {
@@ -1736,7 +1700,7 @@
   },
   {
    "di": 38,
-   "h": 1,
+   "h": 0,
    "fecha": "2027-01-13",
    "tipo": "test",
    "items": [
@@ -1748,7 +1712,7 @@
   },
   {
    "di": 38,
-   "h": 2,
+   "h": 1,
    "fecha": "2027-01-13",
    "tipo": "estudio",
    "items": [
@@ -1759,21 +1723,9 @@
    ]
   },
   {
-   "di": 39,
-   "h": 0,
-   "fecha": "2027-01-14",
-   "tipo": "repTest",
-   "items": [
-    {
-     "i": 28,
-     "pag": 0
-    }
-   ]
-  },
-  {
-   "di": 39,
-   "h": 1,
-   "fecha": "2027-01-14",
+   "di": 38,
+   "h": 2,
+   "fecha": "2027-01-13",
    "tipo": "test",
    "items": [
     {
@@ -1784,7 +1736,19 @@
   },
   {
    "di": 39,
-   "h": 2,
+   "h": 0,
+   "fecha": "2027-01-14",
+   "tipo": "repTest",
+   "items": [
+    {
+     "i": 29,
+     "pag": 0
+    }
+   ]
+  },
+  {
+   "di": 39,
+   "h": 1,
    "fecha": "2027-01-14",
    "tipo": "estudio",
    "items": [
@@ -1795,21 +1759,9 @@
    ]
   },
   {
-   "di": 40,
-   "h": 0,
-   "fecha": "2027-01-15",
-   "tipo": "repTest",
-   "items": [
-    {
-     "i": 29,
-     "pag": 0
-    }
-   ]
-  },
-  {
-   "di": 40,
-   "h": 1,
-   "fecha": "2027-01-15",
+   "di": 39,
+   "h": 2,
+   "fecha": "2027-01-14",
    "tipo": "test",
    "items": [
     {
@@ -1820,7 +1772,19 @@
   },
   {
    "di": 40,
-   "h": 2,
+   "h": 0,
+   "fecha": "2027-01-15",
+   "tipo": "repTest",
+   "items": [
+    {
+     "i": 30,
+     "pag": 0
+    }
+   ]
+  },
+  {
+   "di": 40,
+   "h": 1,
    "fecha": "2027-01-15",
    "tipo": "estudio",
    "items": [
@@ -1831,21 +1795,9 @@
    ]
   },
   {
-   "di": 41,
-   "h": 0,
-   "fecha": "2027-01-18",
-   "tipo": "repTest",
-   "items": [
-    {
-     "i": 30,
-     "pag": 0
-    }
-   ]
-  },
-  {
-   "di": 41,
-   "h": 1,
-   "fecha": "2027-01-18",
+   "di": 40,
+   "h": 2,
+   "fecha": "2027-01-15",
    "tipo": "test",
    "items": [
     {
@@ -1856,7 +1808,19 @@
   },
   {
    "di": 41,
-   "h": 2,
+   "h": 0,
+   "fecha": "2027-01-18",
+   "tipo": "repTest",
+   "items": [
+    {
+     "i": 31,
+     "pag": 0
+    }
+   ]
+  },
+  {
+   "di": 41,
+   "h": 1,
    "fecha": "2027-01-18",
    "tipo": "estudio",
    "items": [
@@ -1867,21 +1831,9 @@
    ]
   },
   {
-   "di": 42,
-   "h": 0,
-   "fecha": "2027-01-21",
-   "tipo": "repTest",
-   "items": [
-    {
-     "i": 31,
-     "pag": 0
-    }
-   ]
-  },
-  {
-   "di": 42,
-   "h": 1,
-   "fecha": "2027-01-21",
+   "di": 41,
+   "h": 2,
+   "fecha": "2027-01-18",
    "tipo": "test",
    "items": [
     {
@@ -1892,7 +1844,19 @@
   },
   {
    "di": 42,
-   "h": 2,
+   "h": 0,
+   "fecha": "2027-01-21",
+   "tipo": "repTest",
+   "items": [
+    {
+     "i": 32,
+     "pag": 0
+    }
+   ]
+  },
+  {
+   "di": 42,
+   "h": 1,
    "fecha": "2027-01-21",
    "tipo": "estudio",
    "items": [
@@ -1903,21 +1867,9 @@
    ]
   },
   {
-   "di": 43,
-   "h": 0,
-   "fecha": "2027-01-22",
-   "tipo": "repTest",
-   "items": [
-    {
-     "i": 32,
-     "pag": 0
-    }
-   ]
-  },
-  {
-   "di": 43,
-   "h": 1,
-   "fecha": "2027-01-22",
+   "di": 42,
+   "h": 2,
+   "fecha": "2027-01-21",
    "tipo": "test",
    "items": [
     {
@@ -1928,7 +1880,19 @@
   },
   {
    "di": 43,
-   "h": 2,
+   "h": 0,
+   "fecha": "2027-01-22",
+   "tipo": "repTest",
+   "items": [
+    {
+     "i": 33,
+     "pag": 0
+    }
+   ]
+  },
+  {
+   "di": 43,
+   "h": 1,
    "fecha": "2027-01-22",
    "tipo": "estudio",
    "items": [
@@ -1939,21 +1903,9 @@
    ]
   },
   {
-   "di": 44,
-   "h": 0,
-   "fecha": "2027-01-25",
-   "tipo": "repTest",
-   "items": [
-    {
-     "i": 33,
-     "pag": 0
-    }
-   ]
-  },
-  {
-   "di": 44,
-   "h": 1,
-   "fecha": "2027-01-25",
+   "di": 43,
+   "h": 2,
+   "fecha": "2027-01-22",
    "tipo": "test",
    "items": [
     {
@@ -1964,7 +1916,19 @@
   },
   {
    "di": 44,
-   "h": 2,
+   "h": 0,
+   "fecha": "2027-01-25",
+   "tipo": "repTest",
+   "items": [
+    {
+     "i": 34,
+     "pag": 0
+    }
+   ]
+  },
+  {
+   "di": 44,
+   "h": 1,
    "fecha": "2027-01-25",
    "tipo": "estudio",
    "items": [
@@ -1975,21 +1939,9 @@
    ]
   },
   {
-   "di": 45,
-   "h": 0,
-   "fecha": "2027-01-26",
-   "tipo": "repTest",
-   "items": [
-    {
-     "i": 34,
-     "pag": 0
-    }
-   ]
-  },
-  {
-   "di": 45,
-   "h": 1,
-   "fecha": "2027-01-26",
+   "di": 44,
+   "h": 2,
+   "fecha": "2027-01-25",
    "tipo": "test",
    "items": [
     {
@@ -2000,7 +1952,7 @@
   },
   {
    "di": 45,
-   "h": 2,
+   "h": 0,
    "fecha": "2027-01-26",
    "tipo": "repResumen",
    "items": [
@@ -2023,13 +1975,37 @@
    ]
   },
   {
+   "di": 45,
+   "h": 1,
+   "fecha": "2027-01-26",
+   "tipo": "testBloque",
+   "items": [
+    {
+     "i": 32,
+     "pag": 0
+    }
+   ]
+  },
+  {
+   "di": 45,
+   "h": 2,
+   "fecha": "2027-01-26",
+   "tipo": "testBloque",
+   "items": [
+    {
+     "i": 33,
+     "pag": 0
+    }
+   ]
+  },
+  {
    "di": 46,
    "h": 0,
    "fecha": "2027-01-27",
    "tipo": "testBloque",
    "items": [
     {
-     "i": 32,
+     "i": 34,
      "pag": 0
     }
    ]
@@ -2041,7 +2017,7 @@
    "tipo": "testBloque",
    "items": [
     {
-     "i": 33,
+     "i": 35,
      "pag": 0
     }
    ]
@@ -2050,54 +2026,6 @@
    "di": 46,
    "h": 2,
    "fecha": "2027-01-27",
-   "tipo": "repResumen",
-   "items": [
-    {
-     "i": 32,
-     "pag": 0
-    },
-    {
-     "i": 33,
-     "pag": 0
-    },
-    {
-     "i": 34,
-     "pag": 0
-    },
-    {
-     "i": 35,
-     "pag": 0
-    }
-   ]
-  },
-  {
-   "di": 47,
-   "h": 0,
-   "fecha": "2027-01-28",
-   "tipo": "testBloque",
-   "items": [
-    {
-     "i": 34,
-     "pag": 0
-    }
-   ]
-  },
-  {
-   "di": 47,
-   "h": 1,
-   "fecha": "2027-01-28",
-   "tipo": "testBloque",
-   "items": [
-    {
-     "i": 35,
-     "pag": 0
-    }
-   ]
-  },
-  {
-   "di": 47,
-   "h": 2,
-   "fecha": "2027-01-28",
    "tipo": "estudio",
    "items": [
     {
@@ -2107,9 +2035,9 @@
    ]
   },
   {
-   "di": 48,
+   "di": 47,
    "h": 0,
-   "fecha": "2027-01-29",
+   "fecha": "2027-01-28",
    "tipo": "test",
    "items": [
     {
@@ -2119,13 +2047,49 @@
    ]
   },
   {
+   "di": 47,
+   "h": 1,
+   "fecha": "2027-01-28",
+   "tipo": "estudio",
+   "items": [
+    {
+     "i": 37,
+     "pag": 2
+    }
+   ]
+  },
+  {
+   "di": 47,
+   "h": 2,
+   "fecha": "2027-01-28",
+   "tipo": "test",
+   "items": [
+    {
+     "i": 37,
+     "pag": 0
+    }
+   ]
+  },
+  {
+   "di": 48,
+   "h": 0,
+   "fecha": "2027-01-29",
+   "tipo": "repTest",
+   "items": [
+    {
+     "i": 37,
+     "pag": 0
+    }
+   ]
+  },
+  {
    "di": 48,
    "h": 1,
    "fecha": "2027-01-29",
    "tipo": "estudio",
    "items": [
     {
-     "i": 37,
+     "i": 38,
      "pag": 2
     }
    ]
@@ -2137,88 +2101,112 @@
    "tipo": "test",
    "items": [
     {
+     "i": 38,
+     "pag": 0
+    }
+   ]
+  },
+  {
+   "di": 49,
+   "h": 0,
+   "fecha": "2027-01-30",
+   "tipo": "repTest",
+   "items": [
+    {
+     "i": 38,
+     "pag": 0
+    }
+   ]
+  },
+  {
+   "di": 49,
+   "h": 1,
+   "fecha": "2027-01-30",
+   "tipo": "estudio",
+   "items": [
+    {
+     "i": 39,
+     "pag": 2
+    }
+   ]
+  },
+  {
+   "di": 49,
+   "h": 2,
+   "fecha": "2027-01-30",
+   "tipo": "test",
+   "items": [
+    {
+     "i": 39,
+     "pag": 0
+    }
+   ]
+  },
+  {
+   "di": 50,
+   "h": 0,
+   "fecha": "2027-01-31",
+   "tipo": "repResumen",
+   "items": [
+    {
+     "i": 36,
+     "pag": 0
+    },
+    {
+     "i": 37,
+     "pag": 0
+    },
+    {
+     "i": 38,
+     "pag": 0
+    },
+    {
+     "i": 39,
+     "pag": 0
+    }
+   ]
+  },
+  {
+   "di": 50,
+   "h": 1,
+   "fecha": "2027-01-31",
+   "tipo": "testBloque",
+   "items": [
+    {
+     "i": 36,
+     "pag": 0
+    }
+   ]
+  },
+  {
+   "di": 50,
+   "h": 2,
+   "fecha": "2027-01-31",
+   "tipo": "testBloque",
+   "items": [
+    {
      "i": 37,
      "pag": 0
     }
    ]
   },
   {
-   "di": 49,
-   "h": 0,
-   "fecha": "2027-01-30",
-   "tipo": "repTest",
-   "items": [
-    {
-     "i": 37,
-     "pag": 0
-    }
-   ]
-  },
-  {
-   "di": 49,
-   "h": 1,
-   "fecha": "2027-01-30",
-   "tipo": "estudio",
-   "items": [
-    {
-     "i": 38,
-     "pag": 2
-    }
-   ]
-  },
-  {
-   "di": 49,
-   "h": 2,
-   "fecha": "2027-01-30",
-   "tipo": "test",
-   "items": [
-    {
-     "i": 38,
-     "pag": 0
-    }
-   ]
-  },
-  {
-   "di": 50,
-   "h": 0,
-   "fecha": "2027-01-31",
-   "tipo": "repTest",
-   "items": [
-    {
-     "i": 38,
-     "pag": 0
-    }
-   ]
-  },
-  {
-   "di": 50,
-   "h": 1,
-   "fecha": "2027-01-31",
-   "tipo": "estudio",
-   "items": [
-    {
-     "i": 39,
-     "pag": 2
-    }
-   ]
-  },
-  {
-   "di": 50,
-   "h": 2,
-   "fecha": "2027-01-31",
-   "tipo": "test",
-   "items": [
-    {
-     "i": 39,
-     "pag": 0
-    }
-   ]
-  },
-  {
    "di": 51,
    "h": 0,
    "fecha": "2027-02-01",
-   "tipo": "repTest",
+   "tipo": "testBloque",
+   "items": [
+    {
+     "i": 38,
+     "pag": 0
+    }
+   ]
+  },
+  {
+   "di": 51,
+   "h": 1,
+   "fecha": "2027-02-01",
+   "tipo": "testBloque",
    "items": [
     {
      "i": 39,
@@ -2228,25 +2216,13 @@
   },
   {
    "di": 51,
-   "h": 1,
+   "h": 2,
    "fecha": "2027-02-01",
    "tipo": "estudio",
    "items": [
     {
      "i": 40,
      "pag": 2
-    }
-   ]
-  },
-  {
-   "di": 51,
-   "h": 2,
-   "fecha": "2027-02-01",
-   "tipo": "test",
-   "items": [
-    {
-     "i": 40,
-     "pag": 0
     }
    ]
   },
@@ -2254,7 +2230,7 @@
    "di": 52,
    "h": 0,
    "fecha": "2027-02-02",
-   "tipo": "repTest",
+   "tipo": "test",
    "items": [
     {
      "i": 40,
@@ -2362,20 +2338,8 @@
    "di": 55,
    "h": 0,
    "fecha": "2027-02-05",
-   "tipo": "repResumen",
+   "tipo": "repTest",
    "items": [
-    {
-     "i": 40,
-     "pag": 0
-    },
-    {
-     "i": 41,
-     "pag": 0
-    },
-    {
-     "i": 42,
-     "pag": 0
-    },
     {
      "i": 43,
      "pag": 0
@@ -2386,11 +2350,11 @@
    "di": 55,
    "h": 1,
    "fecha": "2027-02-05",
-   "tipo": "testBloque",
+   "tipo": "estudio",
    "items": [
     {
-     "i": 40,
-     "pag": 0
+     "i": 44,
+     "pag": 1
     }
    ]
   },
@@ -2398,78 +2362,6 @@
    "di": 55,
    "h": 2,
    "fecha": "2027-02-05",
-   "tipo": "testBloque",
-   "items": [
-    {
-     "i": 41,
-     "pag": 0
-    }
-   ]
-  },
-  {
-   "di": 56,
-   "h": 0,
-   "fecha": "2027-02-08",
-   "tipo": "repResumen",
-   "items": [
-    {
-     "i": 40,
-     "pag": 0
-    },
-    {
-     "i": 41,
-     "pag": 0
-    },
-    {
-     "i": 42,
-     "pag": 0
-    },
-    {
-     "i": 43,
-     "pag": 0
-    }
-   ]
-  },
-  {
-   "di": 56,
-   "h": 1,
-   "fecha": "2027-02-08",
-   "tipo": "testBloque",
-   "items": [
-    {
-     "i": 42,
-     "pag": 0
-    }
-   ]
-  },
-  {
-   "di": 56,
-   "h": 2,
-   "fecha": "2027-02-08",
-   "tipo": "testBloque",
-   "items": [
-    {
-     "i": 43,
-     "pag": 0
-    }
-   ]
-  },
-  {
-   "di": 57,
-   "h": 0,
-   "fecha": "2027-02-09",
-   "tipo": "estudio",
-   "items": [
-    {
-     "i": 44,
-     "pag": 1
-    }
-   ]
-  },
-  {
-   "di": 57,
-   "h": 1,
-   "fecha": "2027-02-09",
    "tipo": "test",
    "items": [
     {
@@ -2479,14 +2371,74 @@
    ]
   },
   {
-   "di": 57,
-   "h": 2,
-   "fecha": "2027-02-09",
+   "di": 56,
+   "h": 0,
+   "fecha": "2027-02-08",
+   "tipo": "repTest",
+   "items": [
+    {
+     "i": 44,
+     "pag": 0
+    }
+   ]
+  },
+  {
+   "di": 56,
+   "h": 1,
+   "fecha": "2027-02-08",
    "tipo": "estudio",
    "items": [
     {
      "i": 45,
      "pag": 1
+    }
+   ]
+  },
+  {
+   "di": 56,
+   "h": 2,
+   "fecha": "2027-02-08",
+   "tipo": "test",
+   "items": [
+    {
+     "i": 45,
+     "pag": 0
+    }
+   ]
+  },
+  {
+   "di": 57,
+   "h": 0,
+   "fecha": "2027-02-09",
+   "tipo": "repTest",
+   "items": [
+    {
+     "i": 45,
+     "pag": 0
+    }
+   ]
+  },
+  {
+   "di": 57,
+   "h": 1,
+   "fecha": "2027-02-09",
+   "tipo": "estudio",
+   "items": [
+    {
+     "i": 46,
+     "pag": 1
+    }
+   ]
+  },
+  {
+   "di": 57,
+   "h": 2,
+   "fecha": "2027-02-09",
+   "tipo": "test",
+   "items": [
+    {
+     "i": 46,
+     "pag": 0
     }
    ]
   },
@@ -2497,7 +2449,7 @@
    "tipo": "repTest",
    "items": [
     {
-     "i": 44,
+     "i": 46,
      "pag": 0
     }
    ]
@@ -2506,54 +2458,6 @@
    "di": 58,
    "h": 1,
    "fecha": "2027-02-10",
-   "tipo": "test",
-   "items": [
-    {
-     "i": 45,
-     "pag": 0
-    }
-   ]
-  },
-  {
-   "di": 58,
-   "h": 2,
-   "fecha": "2027-02-10",
-   "tipo": "estudio",
-   "items": [
-    {
-     "i": 46,
-     "pag": 1
-    }
-   ]
-  },
-  {
-   "di": 59,
-   "h": 0,
-   "fecha": "2027-02-11",
-   "tipo": "repTest",
-   "items": [
-    {
-     "i": 45,
-     "pag": 0
-    }
-   ]
-  },
-  {
-   "di": 59,
-   "h": 1,
-   "fecha": "2027-02-11",
-   "tipo": "test",
-   "items": [
-    {
-     "i": 46,
-     "pag": 0
-    }
-   ]
-  },
-  {
-   "di": 59,
-   "h": 2,
-   "fecha": "2027-02-11",
    "tipo": "estudio",
    "items": [
     {
@@ -2563,10 +2467,70 @@
    ]
   },
   {
+   "di": 58,
+   "h": 2,
+   "fecha": "2027-02-10",
+   "tipo": "test",
+   "items": [
+    {
+     "i": 47,
+     "pag": 0
+    }
+   ]
+  },
+  {
+   "di": 59,
+   "h": 0,
+   "fecha": "2027-02-11",
+   "tipo": "repResumen",
+   "items": [
+    {
+     "i": 44,
+     "pag": 0
+    },
+    {
+     "i": 45,
+     "pag": 0
+    },
+    {
+     "i": 46,
+     "pag": 0
+    },
+    {
+     "i": 47,
+     "pag": 0
+    }
+   ]
+  },
+  {
+   "di": 59,
+   "h": 1,
+   "fecha": "2027-02-11",
+   "tipo": "testBloque",
+   "items": [
+    {
+     "i": 44,
+     "pag": 0
+    }
+   ]
+  },
+  {
+   "di": 59,
+   "h": 2,
+   "fecha": "2027-02-11",
+   "tipo": "testBloque",
+   "items": [
+    {
+     "i": 45,
+     "pag": 0
+    }
+   ]
+  },
+  {
    "di": 60,
    "h": 0,
    "fecha": "2027-02-12",
-   "tipo": "repTest",
+   "tipo": "testBloque",
    "items": [
     {
      "i": 46,
@@ -2578,7 +2542,7 @@
    "di": 60,
    "h": 1,
    "fecha": "2027-02-12",
-   "tipo": "test",
+   "tipo": "testBloque",
    "items": [
     {
      "i": 47,
@@ -2602,18 +2566,6 @@
    "di": 61,
    "h": 0,
    "fecha": "2027-02-15",
-   "tipo": "repTest",
-   "items": [
-    {
-     "i": 47,
-     "pag": 0
-    }
-   ]
-  },
-  {
-   "di": 61,
-   "h": 1,
-   "fecha": "2027-02-15",
    "tipo": "test",
    "items": [
     {
@@ -2624,7 +2576,7 @@
   },
   {
    "di": 61,
-   "h": 2,
+   "h": 1,
    "fecha": "2027-02-15",
    "tipo": "estudio",
    "items": [
@@ -2635,21 +2587,9 @@
    ]
   },
   {
-   "di": 62,
-   "h": 0,
-   "fecha": "2027-02-16",
-   "tipo": "repTest",
-   "items": [
-    {
-     "i": 48,
-     "pag": 0
-    }
-   ]
-  },
-  {
-   "di": 62,
-   "h": 1,
-   "fecha": "2027-02-16",
+   "di": 61,
+   "h": 2,
+   "fecha": "2027-02-15",
    "tipo": "test",
    "items": [
     {
@@ -2660,7 +2600,19 @@
   },
   {
    "di": 62,
-   "h": 2,
+   "h": 0,
+   "fecha": "2027-02-16",
+   "tipo": "repTest",
+   "items": [
+    {
+     "i": 49,
+     "pag": 0
+    }
+   ]
+  },
+  {
+   "di": 62,
+   "h": 1,
    "fecha": "2027-02-16",
    "tipo": "estudio",
    "items": [
@@ -2671,21 +2623,9 @@
    ]
   },
   {
-   "di": 63,
-   "h": 0,
-   "fecha": "2027-02-17",
-   "tipo": "repTest",
-   "items": [
-    {
-     "i": 49,
-     "pag": 0
-    }
-   ]
-  },
-  {
-   "di": 63,
-   "h": 1,
-   "fecha": "2027-02-17",
+   "di": 62,
+   "h": 2,
+   "fecha": "2027-02-16",
    "tipo": "test",
    "items": [
     {
@@ -2696,7 +2636,19 @@
   },
   {
    "di": 63,
-   "h": 2,
+   "h": 0,
+   "fecha": "2027-02-17",
+   "tipo": "repTest",
+   "items": [
+    {
+     "i": 50,
+     "pag": 0
+    }
+   ]
+  },
+  {
+   "di": 63,
+   "h": 1,
    "fecha": "2027-02-17",
    "tipo": "estudio",
    "items": [
@@ -2707,21 +2659,9 @@
    ]
   },
   {
-   "di": 64,
-   "h": 0,
-   "fecha": "2027-02-18",
-   "tipo": "repTest",
-   "items": [
-    {
-     "i": 50,
-     "pag": 0
-    }
-   ]
-  },
-  {
-   "di": 64,
-   "h": 1,
-   "fecha": "2027-02-18",
+   "di": 63,
+   "h": 2,
+   "fecha": "2027-02-17",
    "tipo": "test",
    "items": [
     {
@@ -2732,7 +2672,7 @@
   },
   {
    "di": 64,
-   "h": 2,
+   "h": 0,
    "fecha": "2027-02-18",
    "tipo": "repResumen",
    "items": [
@@ -2755,13 +2695,37 @@
    ]
   },
   {
+   "di": 64,
+   "h": 1,
+   "fecha": "2027-02-18",
+   "tipo": "testBloque",
+   "items": [
+    {
+     "i": 48,
+     "pag": 0
+    }
+   ]
+  },
+  {
+   "di": 64,
+   "h": 2,
+   "fecha": "2027-02-18",
+   "tipo": "testBloque",
+   "items": [
+    {
+     "i": 49,
+     "pag": 0
+    }
+   ]
+  },
+  {
    "di": 65,
    "h": 0,
    "fecha": "2027-02-19",
    "tipo": "testBloque",
    "items": [
     {
-     "i": 48,
+     "i": 50,
      "pag": 0
     }
    ]
@@ -2773,7 +2737,7 @@
    "tipo": "testBloque",
    "items": [
     {
-     "i": 49,
+     "i": 51,
      "pag": 0
     }
    ]
@@ -2782,54 +2746,6 @@
    "di": 65,
    "h": 2,
    "fecha": "2027-02-19",
-   "tipo": "repResumen",
-   "items": [
-    {
-     "i": 48,
-     "pag": 0
-    },
-    {
-     "i": 49,
-     "pag": 0
-    },
-    {
-     "i": 50,
-     "pag": 0
-    },
-    {
-     "i": 51,
-     "pag": 0
-    }
-   ]
-  },
-  {
-   "di": 66,
-   "h": 0,
-   "fecha": "2027-02-22",
-   "tipo": "testBloque",
-   "items": [
-    {
-     "i": 50,
-     "pag": 0
-    }
-   ]
-  },
-  {
-   "di": 66,
-   "h": 1,
-   "fecha": "2027-02-22",
-   "tipo": "testBloque",
-   "items": [
-    {
-     "i": 51,
-     "pag": 0
-    }
-   ]
-  },
-  {
-   "di": 66,
-   "h": 2,
-   "fecha": "2027-02-22",
    "tipo": "estudio",
    "items": [
     {
@@ -2839,9 +2755,9 @@
    ]
   },
   {
-   "di": 67,
+   "di": 66,
    "h": 0,
-   "fecha": "2027-02-23",
+   "fecha": "2027-02-22",
    "tipo": "test",
    "items": [
     {
@@ -2851,10 +2767,43 @@
    ]
   },
   {
-   "di": 67,
+   "di": 66,
    "h": 1,
-   "fecha": "2027-02-23",
+   "fecha": "2027-02-22",
    "tipo": "libre",
+   "items": [
+    {
+     "i": -1
+    }
+   ]
+  },
+  {
+   "di": 66,
+   "h": 2,
+   "fecha": "2027-02-22",
+   "tipo": "libre",
+   "items": [
+    {
+     "i": -1
+    }
+   ]
+  },
+  {
+   "di": 67,
+   "h": 0,
+   "fecha": "2027-02-23",
+   "tipo": "repLibre",
+   "items": [
+    {
+     "i": -1
+    }
+   ]
+  },
+  {
+   "di": 67,
+   "h": 1,
+   "fecha": "2027-02-23",
+   "tipo": "repLibre",
    "items": [
     {
      "i": -1
@@ -2865,7 +2814,7 @@
    "di": 67,
    "h": 2,
    "fecha": "2027-02-23",
-   "tipo": "libre",
+   "tipo": "repLibre",
    "items": [
     {
      "i": -1
@@ -2934,36 +2883,36 @@
    "nombre": "20.– Redes sociales. Características y uso0",
    "pag": 6,
    "horas": 2,
-   "ini": "2026-12-01",
-   "fin": "2026-12-01"
+   "ini": "2026-12-03",
+   "fin": "2026-12-03"
   },
   {
    "nombre": "21.– Computación en la nube (Cloud Computing)",
    "pag": 5,
    "horas": 1,
-   "ini": "2026-12-02",
-   "fin": "2026-12-02"
+   "ini": "2026-12-04",
+   "fin": "2026-12-04"
   },
   {
    "nombre": "22.– ENI: Esquema nacional de interoperabilidad en el ámbito de la administración electrónica",
    "pag": 3,
    "horas": 1,
-   "ini": "2026-12-03",
-   "fin": "2026-12-03"
+   "ini": "2026-12-09",
+   "fin": "2026-12-09"
   },
   {
    "nombre": "23.– Trabajo en grupo y equipos de trabajo",
    "pag": 6,
    "horas": 2,
-   "ini": "2026-12-04",
-   "fin": "2026-12-09"
+   "ini": "2026-12-10",
+   "fin": "2026-12-10"
   },
   {
    "nombre": "24.– Desarrollo y gestión de proyectos",
    "pag": 5,
    "horas": 1,
-   "ini": "2026-12-12",
-   "fin": "2026-12-12"
+   "ini": "2026-12-11",
+   "fin": "2026-12-11"
   },
   {
    "nombre": "25.– Teletrabajo",
@@ -2990,28 +2939,28 @@
    "nombre": "28.– Gestión de amenazas y vulnerabilidades",
    "pag": 5,
    "horas": 1,
-   "ini": "2026-12-15",
-   "fin": "2026-12-15"
-  },
-  {
-   "nombre": "29.– Ciberseguridad",
-   "pag": 4,
-   "horas": 1,
    "ini": "2026-12-16",
    "fin": "2026-12-16"
   },
   {
-   "nombre": "30.– Identificación de usuarios/usuarias. Definición y conceptos",
+   "nombre": "29.– Ciberseguridad",
    "pag": 4,
    "horas": 1,
    "ini": "2026-12-17",
    "fin": "2026-12-17"
   },
   {
+   "nombre": "30.– Identificación de usuarios/usuarias. Definición y conceptos",
+   "pag": 4,
+   "horas": 1,
+   "ini": "2026-12-21",
+   "fin": "2026-12-21"
+  },
+  {
    "nombre": "31.– Esquema nacional de seguridad (ENS)",
    "pag": 7,
    "horas": 2,
-   "ini": "2026-12-21",
+   "ini": "2026-12-22",
    "fin": "2026-12-22"
   },
   {
@@ -3074,8 +3023,8 @@
    "nombre": "02.ORG.TERRITORIAL ESTADO",
    "pag": 2,
    "horas": 1,
-   "ini": "2027-01-13",
-   "fin": "2027-01-13"
+   "ini": "2027-01-12",
+   "fin": "2027-01-12"
   },
   {
    "nombre": "03.DERECHO UE",
@@ -3130,29 +3079,29 @@
    "nombre": "10.LOPDGDD RGPD",
    "pag": 1,
    "horas": 1,
+   "ini": "2027-01-27",
+   "fin": "2027-01-27"
+  },
+  {
+   "nombre": "11.PRL",
+   "pag": 2,
+   "horas": 1,
    "ini": "2027-01-28",
    "fin": "2027-01-28"
   },
   {
-   "nombre": "11.PRL",
+   "nombre": "12.PANTALLAS",
    "pag": 2,
    "horas": 1,
    "ini": "2027-01-29",
    "fin": "2027-01-29"
   },
   {
-   "nombre": "12.PANTALLAS",
+   "nombre": "13.PRIMEROS AUXILIOS",
    "pag": 2,
    "horas": 1,
    "ini": "2027-01-30",
    "fin": "2027-01-30"
-  },
-  {
-   "nombre": "13.PRIMEROS AUXILIOS",
-   "pag": 2,
-   "horas": 1,
-   "ini": "2027-01-31",
-   "fin": "2027-01-31"
   },
   {
    "nombre": "14.GONIERNO ABIERTO",
@@ -3186,29 +3135,29 @@
    "nombre": "18.COMUNICACION",
    "pag": 1,
    "horas": 1,
-   "ini": "2027-02-09",
-   "fin": "2027-02-09"
+   "ini": "2027-02-05",
+   "fin": "2027-02-05"
   },
   {
    "nombre": "19.COMUNICACION ORAL Y ATT PUBLICO",
    "pag": 1,
    "horas": 1,
-   "ini": "2027-02-09",
-   "fin": "2027-02-09"
+   "ini": "2027-02-08",
+   "fin": "2027-02-08"
   },
   {
    "nombre": "20.FUENTES DERECHO ADMIN",
    "pag": 1,
    "horas": 1,
-   "ini": "2027-02-10",
-   "fin": "2027-02-10"
+   "ini": "2027-02-09",
+   "fin": "2027-02-09"
   },
   {
    "nombre": "21.ORG. ADMIN  Y ORGANOS COLEGIADOS",
    "pag": 1,
    "horas": 1,
-   "ini": "2027-02-11",
-   "fin": "2027-02-11"
+   "ini": "2027-02-10",
+   "fin": "2027-02-10"
   },
   {
    "nombre": "22.ACTO ADMIN EFICACIA SILENCIO NULIDAD ANULABILIDAD",
@@ -3242,8 +3191,8 @@
    "nombre": "26.RESPOSABILIDAD PATRIMONIAL AAPP",
    "pag": 1,
    "horas": 1,
-   "ini": "2027-02-22",
-   "fin": "2027-02-22"
+   "ini": "2027-02-19",
+   "fin": "2027-02-19"
   }
  ]
 }

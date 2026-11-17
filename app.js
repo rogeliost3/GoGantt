@@ -1,6 +1,4 @@
 'use strict';
-
-// GOGANT v.1.0.3
 /* ===== Estado y utilidades ===== */
 const $ = s => document.querySelector(s);
 // Copia profunda de un objeto simple.
@@ -172,12 +170,10 @@ function simular(o, qm) {
       if (o.test) { poner('test', [{ i, pag: 0 }]); if (o.repTest) pend = i; }
       blq.push(i);
       if (o.bloques && blq.length >= o.x && (++gi, hacerBloque(gi))) {
-        // Repaso por bloques (H horas por tanda): 1ª hora resúmenes de los x temas; resto, volver a hacer sus tests. Empieza justo tras el último test.
+        // Repaso por bloques: una sola hora de resúmenes de los x temas y después un test de repaso por tema, sin importar cuántos días ocupe. Empieza justo tras el último test.
         pend = null;
-        for (let q = 0, w = 0; q < Math.ceil(blq.length / (H - 1)); q++) {
-          poner('repResumen', blq.map(i2 => ({ i: i2, pag: 0 })));
-          for (let h = 1; h < H; h++) { const i2 = blq[w++ % blq.length]; poner(o.test ? 'testBloque' : 'repResumen', [{ i: i2, pag: 0 }]); }
-        }
+        poner('repResumen', blq.map(i2 => ({ i: i2, pag: 0 })));
+        blq.forEach(i2 => poner(o.test ? 'testBloque' : 'repResumen', [{ i: i2, pag: 0 }]));
         blq = [];
       } else if (o.bloques && blq.length >= o.x) blq = [];
     });
@@ -210,7 +206,7 @@ async function calcular() {
   [...estado.tareas].sort((a, b) => b.prioridad - a.prioridad).forEach(t => {
     if (t.tipo === 'repaso') {
       // Combinaciones (nº de repasos por bloques k, días finales y) más recortadas que la pedida, de más a menos horas de repaso.
-      const por = Math.ceil(o0.x / (H - 1)) * H, comb = [];
+      const por = o0.x + 1, comb = [];
       for (let k = o0.k; k >= 0; k--) for (let y = o0.y; y >= 0; y--) if (k !== o0.k || y !== o0.y) comb.push({ k, y, h: k * por + y * H });
       comb.sort((a, b) => b.h - a.h);
       comb.forEach(c => cands.push({ ...o, k: c.k, y: c.y, bloques: c.k > 0 }));
